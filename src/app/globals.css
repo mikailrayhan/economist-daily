@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+:root {
+  --font-merriweather: "Merriweather", Georgia, Cambria, "Times New Roman", serif;
+  --font-plus-jakarta: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
 @theme inline {
   --color-canvas: #faf9f6;
   --color-surface: #ffffff;
@@ -7,8 +12,8 @@
   --color-ink: #111827;
   --color-slate-body: #4b5563;
   --color-editorial-red: #e3120b;
-  --font-serif: var(--font-merriweather), Georgia, Cambria, "Times New Roman", serif;
-  --font-sans: var(--font-plus-jakarta), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: var(--font-merriweather);
+  --font-sans: var(--font-plus-jakarta);
 }
 
 @layer base {
@@ -22,13 +27,13 @@
   body {
     background-color: #faf9f6;
     color: #111827;
-    font-family: var(--font-sans);
+    font-family: var(--font-plus-jakarta);
     overflow-x: hidden;
   }
 }
 
 .font-editorial {
-  font-family: var(--font-serif);
+  font-family: var(--font-merriweather);
 }
 
 .tabular-nums {
