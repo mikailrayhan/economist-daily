@@ -1,14 +1,14 @@
 {
   "meta": {
-    "asOfTimestamp": "2026-12-19T03:05:30+07:00",
+    "asOfTimestamp": "2026-12-19T06:27:21+07:00",
     "asOfDate": "2026-12-19",
     "displayDate": "19 Desember 2026",
-    "displayTime": "03:05 WIB",
+    "displayTime": "06:27 WIB",
     "mode": "live",
     "version": "1.0"
   },
   "morningBrief": {
-    "headline": "BI Rate Naik ke Level 6,25 Persen: Meredam Amukan Dolar AS dan Menjaga Sasaran Inflasi",
+    "headline": "BI-Rate Naik ke 6,25% di Tengah Amukan Dolar AS dan Tekanan Inflasi Impor",
     "statuses": {
       "monetaryStance": {
         "label": "Stance Moneter",
@@ -17,16 +17,16 @@
       },
       "externalPressure": {
         "label": "Tekanan Eksternal",
-        "value": "Tinggi (Broad USD 125,16, FFR 4,25%)",
+        "value": "Tinggi (USD/IDR Rp18.420, FFR 4,25%)",
         "tone": "warning"
       },
       "inflationZone": {
         "label": "Zona Inflasi",
-        "value": "Terkendali (3,01% YoY)",
+        "value": "Terkendali (IHK YoY 3,01%)",
         "tone": "safe"
       }
     },
-    "summary": "Bank Indonesia resmi menaikkan BI Rate sebesar 25 basis poin menjadi 6,25 persen pada Desember 2026 guna meredam tekanan eksternal dari penguatan dolar Amerika Serikat dan mempertahankan selisih suku bunga dengan The Fed. Kebijakan moneter yang ketat ini berfungsi sebagai langkah preventif untuk mengendalikan inflasi IHK pada level 3,01 persen secara tahunan agar tetap berada dalam sasaran. Di tengah pergerakan kurs USD/IDR di kisaran Rp18.420 dan cadangan devisa yang kuat sebesar USD 147,9 miliar, otoritas moneter terus menjaga stabilitas makroekonomi domestik sambil mengawasi defisit APBN pada tingkat 1,80 persen dari PDB.",
+    "summary": "Bank Indonesia resmi menaikkan BI-Rate sebesar 25 bps menjadi 6,25% pada Desember 2026 sebagai langkah pre-emptive untuk memperkuat stabilitas nilai tukar Rupiah di tengah penguatan dolar AS dan suku bunga The Fed di level 4,25%. Inflasi IHK domestik tetap terjaga pada zona aman di level 3,01% secara YoY, didukung oleh kecukupan cadangan devisa sebesar USD 147,9 miliar. Kebijakan moneter ketat ini berjalan beriringan dengan defisit APBN yang terkendali pada level 1,80% dari PDB untuk menavigasi ketidakpastian global.",
     "sources": [
       {
         "name": "Bisnis.com",
@@ -177,7 +177,7 @@
       "value": 8.03,
       "previousValue": 7.25,
       "unit": "%",
-      "sourceLabel": "Kementerian Keuangan / Bisnis.com & FRED DGS10",
+      "sourceLabel": "Kementerian Keuangan via Bisnis.com & FRED DGS10",
       "period": "12 Desember 2026",
       "sourceUrl": "https://market.bisnis.com/read/20261214/92/2029374/yield-sbn-tinggi-kemenkeu-tak-lelang-tambahan-2026-maupun-prefunding-2027/2",
       "sparkline30d": [
@@ -302,8 +302,8 @@
           "value": 8.03
         }
       ],
-      "ust10yValue": 4.9,
-      "ust10yPreviousValue": 4.84
+      "ust10yValue": 4.99,
+      "ust10yPreviousValue": 4.9
     },
     "dxy": {
       "value": 125.16,
@@ -1054,9 +1054,9 @@
       "source": "Federal Reserve (FRED DFEDTARU)"
     },
     "ust10y": {
-      "value": 4.9,
-      "previousValue": 4.84,
-      "period": "16 Des 2026",
+      "value": 4.99,
+      "previousValue": 4.9,
+      "period": "17 Des 2026",
       "source": "US Treasury (FRED DGS10)"
     }
   }
