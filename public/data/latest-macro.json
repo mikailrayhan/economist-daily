@@ -1,14 +1,14 @@
 {
   "meta": {
-    "asOfTimestamp": "2026-12-19T02:14:37+07:00",
+    "asOfTimestamp": "2026-12-19T03:05:30+07:00",
     "asOfDate": "2026-12-19",
     "displayDate": "19 Desember 2026",
-    "displayTime": "02:14 WIB",
+    "displayTime": "03:05 WIB",
     "mode": "live",
     "version": "1.0"
   },
   "morningBrief": {
-    "headline": "BI Rate Naik ke 6,25 Persen, Benteng Moneter Diperkuat di Tengah Badai Dolar",
+    "headline": "BI Rate Naik ke Level 6,25 Persen: Meredam Amukan Dolar AS dan Menjaga Sasaran Inflasi",
     "statuses": {
       "monetaryStance": {
         "label": "Stance Moneter",
@@ -17,19 +17,19 @@
       },
       "externalPressure": {
         "label": "Tekanan Eksternal",
-        "value": "Tinggi",
-        "tone": "danger"
+        "value": "Tinggi (Broad USD 125,16, FFR 4,25%)",
+        "tone": "warning"
       },
       "inflationZone": {
         "label": "Zona Inflasi",
-        "value": "Terjaga",
+        "value": "Terkendali (3,01% YoY)",
         "tone": "safe"
       }
     },
-    "summary": "Bank Indonesia resmi menaikkan BI Rate sebesar 25 basis poin menjadi 6,25 persen untuk memperkuat stabilitas rupiah serta meredam dampak kenaikan suku bunga The Fed yang berada di level 4,25 persen. Langkah preemptive ini diambil di tengah tekanan imported inflation, meskipun inflasi domestik tetap terkendali pada angka 3,01 persen. Stabilitas nilai tukar yang terjaga melalui cadangan devisa sebesar 147,9 miliar dolar AS dan disiplin fiskal dengan defisit APBN 1,80 persen menjadi pilar penting bagi ketahanan ekonomi di tengah gejolak pasar global. Kebijakan ini diharapkan mampu mengunci ekspektasi inflasi tahun 2027 tetap dalam rentang sasaran meskipun ekonomi domestik tetap harus menghadapi tantangan dari pelemahan kurs dan volatilitas harga energi.",
+    "summary": "Bank Indonesia resmi menaikkan BI Rate sebesar 25 basis poin menjadi 6,25 persen pada Desember 2026 guna meredam tekanan eksternal dari penguatan dolar Amerika Serikat dan mempertahankan selisih suku bunga dengan The Fed. Kebijakan moneter yang ketat ini berfungsi sebagai langkah preventif untuk mengendalikan inflasi IHK pada level 3,01 persen secara tahunan agar tetap berada dalam sasaran. Di tengah pergerakan kurs USD/IDR di kisaran Rp18.420 dan cadangan devisa yang kuat sebesar USD 147,9 miliar, otoritas moneter terus menjaga stabilitas makroekonomi domestik sambil mengawasi defisit APBN pada tingkat 1,80 persen dari PDB.",
     "sources": [
       {
-        "name": "Bisnis Indonesia",
+        "name": "Bisnis.com",
         "url": "https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-625-di-desember-2026"
       },
       {
@@ -177,7 +177,7 @@
       "value": 8.03,
       "previousValue": 7.25,
       "unit": "%",
-      "sourceLabel": "Kementerian Keuangan via Bisnis.com & FRED DGS10",
+      "sourceLabel": "Kementerian Keuangan / Bisnis.com & FRED DGS10",
       "period": "12 Desember 2026",
       "sourceUrl": "https://market.bisnis.com/read/20261214/92/2029374/yield-sbn-tinggi-kemenkeu-tak-lelang-tambahan-2026-maupun-prefunding-2027/2",
       "sparkline30d": [
