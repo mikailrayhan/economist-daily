@@ -1,0 +1,118 @@
+{
+  "lastReviewed": "2026-12-19",
+  "lastMonthlySync": "2026-12-19",
+  "pdbYoY": {
+    "value": 5.47,
+    "previousValue": 5.04,
+    "period": "Q3-2026",
+    "source": "BPS-Statistics Indonesia",
+    "periodYYYYMM": "2026-Q3",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://www.bps.go.id/en/pressrelease/2026/11/05/169700/indonesia-s-economic-growth-in-q3-2026-was-5-47-percent--y-on-y-.html",
+    "verifiedAt": "2026-12-19"
+  },
+  "pmi": {
+    "value": 54.8,
+    "previousValue": 54,
+    "period": "November 2026",
+    "source": "S&P Global",
+    "periodYYYYMM": "2026-11",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://www.cnbcindonesia.com/market/20261202150907-17-790518/breaking-ihsg-turun-1-ini-penyebabnya",
+    "verifiedAt": "2026-12-19"
+  },
+  "ikk": {
+    "value": 119.7,
+    "previousValue": 119.9,
+    "period": "November 2026",
+    "source": "Bank Indonesia",
+    "periodYYYYMM": "2026-11",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826726.aspx",
+    "verifiedAt": "2026-12-19"
+  },
+  "iprYoY": {
+    "value": 1.2,
+    "previousValue": 3.7,
+    "period": "November 2026",
+    "source": "Bank Indonesia",
+    "periodYYYYMM": "2026-11",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://www.bi.go.id:443/id/publikasi/ruang-media/news-release",
+    "verifiedAt": "2026-12-19"
+  },
+  "biRate": {
+    "value": 6.25,
+    "previousValue": 6,
+    "period": "Desember 2026",
+    "source": "Bank Indonesia",
+    "periodYYYYMM": "2026-12",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+    "verifiedAt": "2026-12-19"
+  },
+  "inflation": {
+    "headlineYoY": 3.01,
+    "previousHeadlineYoY": 3.23,
+    "coreYoY": 2.41,
+    "volatileFoodYoY": 5.23,
+    "period": "November 2026",
+    "source": "BPS",
+    "periodYYYYMM": "2026-11",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://www.bps.go.id",
+    "verifiedAt": "2026-12-19"
+  },
+  "creditGrowthYoY": {
+    "value": 13.79,
+    "previousValue": 10.6,
+    "period": "November 2026",
+    "source": "Bank Indonesia",
+    "periodYYYYMM": "2026-11",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://pusatdata.kontan.co.id/infografik/298/BI-Rate-Naik-Menjadi-625-pada-Desember-2026",
+    "verifiedAt": "2026-12-19"
+  },
+  "nplGross": {
+    "value": 2.09,
+    "previousValue": 2.28,
+    "period": "Juni 2026",
+    "source": "OJK",
+    "periodYYYYMM": "2026-06",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://www.cnbcindonesia.com/market/20260803161432-17-756159/ojk-ungkap-kredit-perbankan-juni-2026-tumbuh-1267",
+    "verifiedAt": "2026-12-19"
+  },
+  "fxReserves": {
+    "valueUsdB": 147.9,
+    "previousValueUsdB": 146.8,
+    "monthsOfImports": 5.2,
+    "period": "November 2026",
+    "source": "Bank Indonesia",
+    "periodYYYYMM": "2026-11",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://epaper.bisnis.com/articles/read/20261208/245/2027582/memompa-cadangan-devisa",
+    "verifiedAt": "2026-12-19"
+  },
+  "tradeBalance": {
+    "valueUsdB": 1.65,
+    "previousValueUsdB": 3.36,
+    "consecutiveSurplusMonths": 79,
+    "period": "Oktober 2026",
+    "source": "BPS",
+    "periodYYYYMM": "2026-10",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://pusatdata.kontan.co.id/infografik/238/Nilai-tukar-rupiah-berada-dalam-tren-pelemahan-sejak-awal-tahun-hingga-Mei-2026",
+    "verifiedAt": "2026-12-19"
+  },
+  "apbnDeficitPctGdp": {
+    "value": 1.8,
+    "previousValue": 1.47,
+    "period": "November 2026",
+    "source": "Kementerian Keuangan",
+    "periodYYYYMM": "2026-11",
+    "verificationStatus": "AUTO-GROUNDED",
+    "sourceUrl": "https://amp.kontan.co.id/news/defisit-apbn-2026-rp-464-t-per-november-menkeu-belanja-bakal-melonjak-pada-desember",
+    "verifiedAt": "2026-12-19"
+  }
+}

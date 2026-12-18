@@ -1,0 +1,67 @@
+name: Daily Macro Data Update
+
+on:
+  schedule:
+    # Berjalan otomatis setiap hari pukul 06:00 WIB (23:00 UTC)
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      force_all:
+        description: "Paksa pembaruan penuh seluruh 21 indikator (termasuk 8 kueri bulanan)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-macro-update
+  cancel-in-progress: false
+
+jobs:
+  update-macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repositori
+        uses: actions/checkout@v4
+
+      - name: Siapkan Node.js 22 LTS
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Pasang dependensi bersih
+        run: npm ci
+
+      - name: Jalankan skrip pembaruan makro
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: |
+          if [ "${{ inputs.force_all }}" = "true" ]; then
+            echo "Menjalankan pembaruan penuh 21 indikator (--force-all)..."
+            npm run update:macro:all
+          else
+            echo "Menjalankan pembaruan harian standar..."
+            npm run update:macro
+          fi
+
+      - name: Commit dan push perubahan data jika ada
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add public/data/latest-macro.json src/data/monthly-curated.json src/data/history-monthly.json
+
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan data baru pada ketiga file JSON. Melewati commit."
+            exit 0
+          fi
+
+          git commit -m "chore(data): daily macro update"
+          git push

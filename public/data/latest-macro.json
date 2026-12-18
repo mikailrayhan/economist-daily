@@ -1,0 +1,1063 @@
+{
+  "meta": {
+    "asOfTimestamp": "2026-12-19T02:14:37+07:00",
+    "asOfDate": "2026-12-19",
+    "displayDate": "19 Desember 2026",
+    "displayTime": "02:14 WIB",
+    "mode": "live",
+    "version": "1.0"
+  },
+  "morningBrief": {
+    "headline": "BI Rate Naik ke 6,25 Persen, Benteng Moneter Diperkuat di Tengah Badai Dolar",
+    "statuses": {
+      "monetaryStance": {
+        "label": "Stance Moneter",
+        "value": "Ketat / Pro-Stabilitas (6,25%, +25 bps)",
+        "tone": "policy"
+      },
+      "externalPressure": {
+        "label": "Tekanan Eksternal",
+        "value": "Tinggi",
+        "tone": "danger"
+      },
+      "inflationZone": {
+        "label": "Zona Inflasi",
+        "value": "Terjaga",
+        "tone": "safe"
+      }
+    },
+    "summary": "Bank Indonesia resmi menaikkan BI Rate sebesar 25 basis poin menjadi 6,25 persen untuk memperkuat stabilitas rupiah serta meredam dampak kenaikan suku bunga The Fed yang berada di level 4,25 persen. Langkah preemptive ini diambil di tengah tekanan imported inflation, meskipun inflasi domestik tetap terkendali pada angka 3,01 persen. Stabilitas nilai tukar yang terjaga melalui cadangan devisa sebesar 147,9 miliar dolar AS dan disiplin fiskal dengan defisit APBN 1,80 persen menjadi pilar penting bagi ketahanan ekonomi di tengah gejolak pasar global. Kebijakan ini diharapkan mampu mengunci ekspektasi inflasi tahun 2027 tetap dalam rentang sasaran meskipun ekonomi domestik tetap harus menghadapi tantangan dari pelemahan kurs dan volatilitas harga energi.",
+    "sources": [
+      {
+        "name": "Bisnis Indonesia",
+        "url": "https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-625-di-desember-2026"
+      },
+      {
+        "name": "Kontan",
+        "url": "https://pusatdata.kontan.co.id/infografik/298/BI-Rate-Naik-Menjadi-625-pada-Desember-2026"
+      },
+      {
+        "name": "CNBC Indonesia",
+        "url": "https://www.cnbcindonesia.com/research/20261214093503-128-793845/inflasi-defisit-apbn-pengangguran-ini-14-rapor-ekonomi-ri-akhir-2026"
+      }
+    ]
+  },
+  "dailyPulse": {
+    "usdIdr": {
+      "value": 18420,
+      "previousValue": 18447,
+      "unit": "IDR",
+      "sourceLabel": "Ref. Pasar ECB (Frankfurter)",
+      "period": "18 Des 2026",
+      "sourceUrl": "https://www.frankfurter.dev",
+      "sparkline30d": [
+        {
+          "date": "09 Nov",
+          "value": 18077
+        },
+        {
+          "date": "10 Nov",
+          "value": 18062
+        },
+        {
+          "date": "11 Nov",
+          "value": 18175
+        },
+        {
+          "date": "12 Nov",
+          "value": 18253
+        },
+        {
+          "date": "13 Nov",
+          "value": 18245
+        },
+        {
+          "date": "16 Nov",
+          "value": 18259
+        },
+        {
+          "date": "17 Nov",
+          "value": 18271
+        },
+        {
+          "date": "18 Nov",
+          "value": 18254
+        },
+        {
+          "date": "19 Nov",
+          "value": 18261
+        },
+        {
+          "date": "20 Nov",
+          "value": 18263
+        },
+        {
+          "date": "23 Nov",
+          "value": 18222
+        },
+        {
+          "date": "24 Nov",
+          "value": 18229
+        },
+        {
+          "date": "25 Nov",
+          "value": 18341
+        },
+        {
+          "date": "26 Nov",
+          "value": 18394
+        },
+        {
+          "date": "27 Nov",
+          "value": 18378
+        },
+        {
+          "date": "30 Nov",
+          "value": 18395
+        },
+        {
+          "date": "01 Des",
+          "value": 18361
+        },
+        {
+          "date": "02 Des",
+          "value": 18412
+        },
+        {
+          "date": "03 Des",
+          "value": 18405
+        },
+        {
+          "date": "04 Des",
+          "value": 18407
+        },
+        {
+          "date": "07 Des",
+          "value": 18375
+        },
+        {
+          "date": "08 Des",
+          "value": 18398
+        },
+        {
+          "date": "09 Des",
+          "value": 18375
+        },
+        {
+          "date": "10 Des",
+          "value": 18382
+        },
+        {
+          "date": "11 Des",
+          "value": 18391
+        },
+        {
+          "date": "14 Des",
+          "value": 18417
+        },
+        {
+          "date": "15 Des",
+          "value": 18416
+        },
+        {
+          "date": "16 Des",
+          "value": 18412
+        },
+        {
+          "date": "17 Des",
+          "value": 18447
+        },
+        {
+          "date": "18 Des",
+          "value": 18420
+        }
+      ]
+    },
+    "sbn10y": {
+      "value": 8.03,
+      "previousValue": 7.25,
+      "unit": "%",
+      "sourceLabel": "Kementerian Keuangan via Bisnis.com & FRED DGS10",
+      "period": "12 Desember 2026",
+      "sourceUrl": "https://market.bisnis.com/read/20261214/92/2029374/yield-sbn-tinggi-kemenkeu-tak-lelang-tambahan-2026-maupun-prefunding-2027/2",
+      "sparkline30d": [
+        {
+          "date": "20 Nov",
+          "value": 6.75
+        },
+        {
+          "date": "21 Nov",
+          "value": 6.76
+        },
+        {
+          "date": "22 Nov",
+          "value": 6.75
+        },
+        {
+          "date": "23 Nov",
+          "value": 6.77
+        },
+        {
+          "date": "24 Nov",
+          "value": 6.79
+        },
+        {
+          "date": "25 Nov",
+          "value": 6.8
+        },
+        {
+          "date": "26 Nov",
+          "value": 6.78
+        },
+        {
+          "date": "27 Nov",
+          "value": 6.81
+        },
+        {
+          "date": "28 Nov",
+          "value": 6.82
+        },
+        {
+          "date": "29 Nov",
+          "value": 6.8
+        },
+        {
+          "date": "30 Nov",
+          "value": 6.79
+        },
+        {
+          "date": "01 Des",
+          "value": 6.81
+        },
+        {
+          "date": "02 Des",
+          "value": 6.83
+        },
+        {
+          "date": "03 Des",
+          "value": 6.82
+        },
+        {
+          "date": "04 Des",
+          "value": 6.84
+        },
+        {
+          "date": "05 Des",
+          "value": 6.86
+        },
+        {
+          "date": "06 Des",
+          "value": 6.85
+        },
+        {
+          "date": "07 Des",
+          "value": 6.86
+        },
+        {
+          "date": "08 Des",
+          "value": 6.88
+        },
+        {
+          "date": "09 Des",
+          "value": 6.89
+        },
+        {
+          "date": "10 Des",
+          "value": 6.87
+        },
+        {
+          "date": "11 Des",
+          "value": 6.88
+        },
+        {
+          "date": "12 Des",
+          "value": 6.9
+        },
+        {
+          "date": "13 Des",
+          "value": 6.88
+        },
+        {
+          "date": "14 Des",
+          "value": 6.89
+        },
+        {
+          "date": "15 Des",
+          "value": 6.9
+        },
+        {
+          "date": "16 Des",
+          "value": 6.86
+        },
+        {
+          "date": "17 Des",
+          "value": 6.87
+        },
+        {
+          "date": "18 Des",
+          "value": 6.92
+        },
+        {
+          "date": "19 Des",
+          "value": 8.03
+        }
+      ],
+      "ust10yValue": 4.9,
+      "ust10yPreviousValue": 4.84
+    },
+    "dxy": {
+      "value": 125.16,
+      "previousValue": 125.2,
+      "unit": "Indeks",
+      "sourceLabel": "Indeks Dolar Luas AS / Broad USD (FRED DTWEXBGS)",
+      "period": "11 Des 2026",
+      "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS",
+      "sparkline30d": [
+        {
+          "date": "29 Okt",
+          "value": 121.74
+        },
+        {
+          "date": "30 Okt",
+          "value": 121.67
+        },
+        {
+          "date": "02 Nov",
+          "value": 121.37
+        },
+        {
+          "date": "03 Nov",
+          "value": 121.81
+        },
+        {
+          "date": "04 Nov",
+          "value": 121.4
+        },
+        {
+          "date": "05 Nov",
+          "value": 121.51
+        },
+        {
+          "date": "06 Nov",
+          "value": 121.88
+        },
+        {
+          "date": "09 Nov",
+          "value": 121.66
+        },
+        {
+          "date": "10 Nov",
+          "value": 122.11
+        },
+        {
+          "date": "12 Nov",
+          "value": 122.54
+        },
+        {
+          "date": "13 Nov",
+          "value": 122.65
+        },
+        {
+          "date": "16 Nov",
+          "value": 122.86
+        },
+        {
+          "date": "17 Nov",
+          "value": 122.61
+        },
+        {
+          "date": "18 Nov",
+          "value": 123.14
+        },
+        {
+          "date": "19 Nov",
+          "value": 123.53
+        },
+        {
+          "date": "20 Nov",
+          "value": 123.6
+        },
+        {
+          "date": "23 Nov",
+          "value": 124.04
+        },
+        {
+          "date": "24 Nov",
+          "value": 124
+        },
+        {
+          "date": "25 Nov",
+          "value": 124.1
+        },
+        {
+          "date": "27 Nov",
+          "value": 123.99
+        },
+        {
+          "date": "30 Nov",
+          "value": 124.33
+        },
+        {
+          "date": "01 Des",
+          "value": 124.3
+        },
+        {
+          "date": "02 Des",
+          "value": 124.41
+        },
+        {
+          "date": "03 Des",
+          "value": 124.62
+        },
+        {
+          "date": "04 Des",
+          "value": 124.59
+        },
+        {
+          "date": "07 Des",
+          "value": 124.58
+        },
+        {
+          "date": "08 Des",
+          "value": 124.74
+        },
+        {
+          "date": "09 Des",
+          "value": 124.56
+        },
+        {
+          "date": "10 Des",
+          "value": 125.2
+        },
+        {
+          "date": "11 Des",
+          "value": 125.16
+        }
+      ]
+    },
+    "brent": {
+      "value": 83.33,
+      "previousValue": 84.28,
+      "unit": "USD/barel",
+      "sourceLabel": "FRED DCOILBRENTEU",
+      "period": "15 Des 2026",
+      "sourceUrl": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "sparkline30d": [
+        {
+          "date": "04 Nov",
+          "value": 91.84
+        },
+        {
+          "date": "05 Nov",
+          "value": 97.96
+        },
+        {
+          "date": "06 Nov",
+          "value": 97.83
+        },
+        {
+          "date": "09 Nov",
+          "value": 91.03
+        },
+        {
+          "date": "10 Nov",
+          "value": 90.16
+        },
+        {
+          "date": "11 Nov",
+          "value": 92.14
+        },
+        {
+          "date": "12 Nov",
+          "value": 95.42
+        },
+        {
+          "date": "13 Nov",
+          "value": 95.17
+        },
+        {
+          "date": "16 Nov",
+          "value": 92.9
+        },
+        {
+          "date": "17 Nov",
+          "value": 92.94
+        },
+        {
+          "date": "18 Nov",
+          "value": 92.88
+        },
+        {
+          "date": "19 Nov",
+          "value": 95.17
+        },
+        {
+          "date": "20 Nov",
+          "value": 92.76
+        },
+        {
+          "date": "23 Nov",
+          "value": 91.2
+        },
+        {
+          "date": "24 Nov",
+          "value": 91.8
+        },
+        {
+          "date": "25 Nov",
+          "value": 96.11
+        },
+        {
+          "date": "26 Nov",
+          "value": 98.14
+        },
+        {
+          "date": "27 Nov",
+          "value": 99.91
+        },
+        {
+          "date": "30 Nov",
+          "value": 99.13
+        },
+        {
+          "date": "01 Des",
+          "value": 98.28
+        },
+        {
+          "date": "02 Des",
+          "value": 101.81
+        },
+        {
+          "date": "03 Des",
+          "value": 99.52
+        },
+        {
+          "date": "04 Des",
+          "value": 96.89
+        },
+        {
+          "date": "07 Des",
+          "value": 95.19
+        },
+        {
+          "date": "08 Des",
+          "value": 101.36
+        },
+        {
+          "date": "09 Des",
+          "value": 95.7
+        },
+        {
+          "date": "10 Des",
+          "value": 90.83
+        },
+        {
+          "date": "11 Des",
+          "value": 84.37
+        },
+        {
+          "date": "14 Des",
+          "value": 84.28
+        },
+        {
+          "date": "15 Des",
+          "value": 83.33
+        }
+      ]
+    },
+    "ihsg": {
+      "value": 5061.3,
+      "previousValue": 5076,
+      "unit": "Poin",
+      "sourceLabel": "BEI (^JKSE)",
+      "period": "17 Des 2026",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EJKSE",
+      "sparkline30d": [
+        {
+          "date": "06 Nov",
+          "value": 5050.4
+        },
+        {
+          "date": "09 Nov",
+          "value": 5073.8
+        },
+        {
+          "date": "10 Nov",
+          "value": 5125.7
+        },
+        {
+          "date": "11 Nov",
+          "value": 5115
+        },
+        {
+          "date": "12 Nov",
+          "value": 5250.9
+        },
+        {
+          "date": "13 Nov",
+          "value": 5344.4
+        },
+        {
+          "date": "16 Nov",
+          "value": 5321
+        },
+        {
+          "date": "17 Nov",
+          "value": 5304.8
+        },
+        {
+          "date": "18 Nov",
+          "value": 5247.9
+        },
+        {
+          "date": "19 Nov",
+          "value": 5194.1
+        },
+        {
+          "date": "20 Nov",
+          "value": 5146.3
+        },
+        {
+          "date": "23 Nov",
+          "value": 5215.9
+        },
+        {
+          "date": "24 Nov",
+          "value": 5241.6
+        },
+        {
+          "date": "25 Nov",
+          "value": 5197.6
+        },
+        {
+          "date": "26 Nov",
+          "value": 5242.2
+        },
+        {
+          "date": "27 Nov",
+          "value": 5338.5
+        },
+        {
+          "date": "30 Nov",
+          "value": 5394.3
+        },
+        {
+          "date": "01 Des",
+          "value": 5476.2
+        },
+        {
+          "date": "02 Des",
+          "value": 5434.6
+        },
+        {
+          "date": "03 Des",
+          "value": 5413.1
+        },
+        {
+          "date": "04 Des",
+          "value": 5410.7
+        },
+        {
+          "date": "07 Des",
+          "value": 5358
+        },
+        {
+          "date": "08 Des",
+          "value": 5352.6
+        },
+        {
+          "date": "09 Des",
+          "value": 5262.6
+        },
+        {
+          "date": "10 Des",
+          "value": 5312.4
+        },
+        {
+          "date": "11 Des",
+          "value": 5194.5
+        },
+        {
+          "date": "14 Des",
+          "value": 5170.5
+        },
+        {
+          "date": "15 Des",
+          "value": 5120.5
+        },
+        {
+          "date": "16 Des",
+          "value": 5076
+        },
+        {
+          "date": "17 Des",
+          "value": 5061.3
+        }
+      ]
+    }
+  },
+  "releaseRadar": [
+    {
+      "id": "inflasi-bps-des-2026",
+      "title": "Inflasi IHK Desember 2026",
+      "institution": "BPS",
+      "releaseDate": "2027-01-04",
+      "pillar": "moneter",
+      "previousActual": "3,01% YoY",
+      "consensus": "2,30% YoY",
+      "importance": "Tinggi"
+    },
+    {
+      "id": "cadev-bi-des-2026",
+      "title": "Cadangan Devisa Desember 2026",
+      "institution": "Bank Indonesia",
+      "releaseDate": "2027-01-07",
+      "pillar": "eksternal",
+      "previousActual": "USD 147,9 M",
+      "consensus": "USD 152,2 M",
+      "importance": "Menengah"
+    },
+    {
+      "id": "neraca-dagang-des-2026",
+      "title": "Neraca Perdagangan Desember 2026",
+      "institution": "BPS",
+      "releaseDate": "2027-01-15",
+      "pillar": "eksternal",
+      "previousActual": "Surplus USD 1,65 M",
+      "consensus": "Surplus USD 2,90 M",
+      "importance": "Tinggi"
+    },
+    {
+      "id": "rdg-bi-jan-2027",
+      "title": "Rapat Dewan Gubernur (RDG) BI Januari",
+      "institution": "Bank Indonesia",
+      "releaseDate": "2027-01-20",
+      "pillar": "moneter",
+      "previousActual": "6,25%",
+      "consensus": "Pantau Kurs & The Fed",
+      "importance": "Tinggi"
+    }
+  ],
+  "monthlyHistory": [
+    {
+      "month": "Jan 26",
+      "isoMonth": "2026-01",
+      "ffr": 3.75,
+      "biRate": 5.5,
+      "creditGrowthYoY": 10.2,
+      "inflationHeadlineYoY": 1.62,
+      "inflationCoreYoY": 2.08,
+      "inflationVolatileYoY": 1.35,
+      "ikk": 124.2,
+      "pmi": 51.4,
+      "fxReservesUsdB": 146.2,
+      "tradeBalanceUsdB": 2.75,
+      "usdIdrEndMonth": 16788,
+      "apbnDeficitPctGdp": 0.14
+    },
+    {
+      "month": "Feb 26",
+      "isoMonth": "2026-02",
+      "ffr": 3.75,
+      "biRate": 5.5,
+      "creditGrowthYoY": 10.4,
+      "inflationHeadlineYoY": 1.44,
+      "inflationCoreYoY": 2.11,
+      "inflationVolatileYoY": 0.92,
+      "ikk": 123.5,
+      "pmi": 51.8,
+      "fxReservesUsdB": 146.9,
+      "tradeBalanceUsdB": 2.98,
+      "usdIdrEndMonth": 16801,
+      "apbnDeficitPctGdp": 0.31
+    },
+    {
+      "month": "Mar 26",
+      "isoMonth": "2026-03",
+      "ffr": 3.75,
+      "biRate": 5.5,
+      "creditGrowthYoY": 10.7,
+      "inflationHeadlineYoY": 2.48,
+      "inflationCoreYoY": 2.18,
+      "inflationVolatileYoY": 4.15,
+      "ikk": 126.1,
+      "pmi": 52.3,
+      "fxReservesUsdB": 147.8,
+      "tradeBalanceUsdB": 3.65,
+      "usdIdrEndMonth": 16965,
+      "apbnDeficitPctGdp": 0.56
+    },
+    {
+      "month": "Apr 26",
+      "isoMonth": "2026-04",
+      "ffr": 3.75,
+      "biRate": 5.5,
+      "creditGrowthYoY": 11.1,
+      "inflationHeadlineYoY": 2.72,
+      "inflationCoreYoY": 2.24,
+      "inflationVolatileYoY": 4.68,
+      "ikk": 127,
+      "pmi": 51.2,
+      "fxReservesUsdB": 145.6,
+      "tradeBalanceUsdB": 3.1,
+      "usdIdrEndMonth": 17346,
+      "apbnDeficitPctGdp": 0.78
+    },
+    {
+      "month": "Mei 26",
+      "isoMonth": "2026-05",
+      "ffr": 3.75,
+      "biRate": 5.5,
+      "creditGrowthYoY": 10.9,
+      "inflationHeadlineYoY": 2.35,
+      "inflationCoreYoY": 2.2,
+      "inflationVolatileYoY": 3.4,
+      "ikk": 124.8,
+      "pmi": 50.4,
+      "fxReservesUsdB": 146.4,
+      "tradeBalanceUsdB": 2.86,
+      "usdIdrEndMonth": 17816,
+      "apbnDeficitPctGdp": 1.02
+    },
+    {
+      "month": "Jun 26",
+      "isoMonth": "2026-06",
+      "ffr": 3.75,
+      "biRate": 5.75,
+      "creditGrowthYoY": 10.5,
+      "inflationHeadlineYoY": 2.12,
+      "inflationCoreYoY": 2.16,
+      "inflationVolatileYoY": 2.65,
+      "ikk": 122.4,
+      "pmi": 49.4,
+      "fxReservesUsdB": 147.5,
+      "tradeBalanceUsdB": 2.42,
+      "usdIdrEndMonth": 17903,
+      "apbnDeficitPctGdp": 1.29
+    },
+    {
+      "month": "Jul 26",
+      "isoMonth": "2026-07",
+      "ffr": 3.75,
+      "biRate": 5.75,
+      "creditGrowthYoY": 10.3,
+      "inflationHeadlineYoY": 1.98,
+      "inflationCoreYoY": 2.14,
+      "inflationVolatileYoY": 2.1,
+      "ikk": 121.6,
+      "pmi": 49.1,
+      "fxReservesUsdB": 148.2,
+      "tradeBalanceUsdB": 2.28,
+      "usdIdrEndMonth": 18052,
+      "apbnDeficitPctGdp": 1.54
+    },
+    {
+      "month": "Agu 26",
+      "isoMonth": "2026-08",
+      "ffr": 3.75,
+      "biRate": 5.75,
+      "creditGrowthYoY": 10.4,
+      "inflationHeadlineYoY": 1.89,
+      "inflationCoreYoY": 2.15,
+      "inflationVolatileYoY": 1.82,
+      "ikk": 122.1,
+      "pmi": 49.7,
+      "fxReservesUsdB": 149.1,
+      "tradeBalanceUsdB": 2.64,
+      "usdIdrEndMonth": 17710,
+      "apbnDeficitPctGdp": 1.78
+    },
+    {
+      "month": "Sep 26",
+      "isoMonth": "2026-09",
+      "ffr": 4,
+      "biRate": 5.75,
+      "creditGrowthYoY": 10.5,
+      "inflationHeadlineYoY": 1.95,
+      "inflationCoreYoY": 2.19,
+      "inflationVolatileYoY": 1.96,
+      "ikk": 123,
+      "pmi": 50.3,
+      "fxReservesUsdB": 149.9,
+      "tradeBalanceUsdB": 3.05,
+      "usdIdrEndMonth": 17891,
+      "apbnDeficitPctGdp": 1.96
+    },
+    {
+      "month": "Okt 26",
+      "isoMonth": "2026-10",
+      "ffr": 4,
+      "biRate": 5.75,
+      "creditGrowthYoY": 10.6,
+      "inflationHeadlineYoY": 2.04,
+      "inflationCoreYoY": 2.22,
+      "inflationVolatileYoY": 2.38,
+      "ikk": 123.8,
+      "pmi": 50.9,
+      "fxReservesUsdB": 150.4,
+      "tradeBalanceUsdB": 1.65,
+      "usdIdrEndMonth": 18148,
+      "apbnDeficitPctGdp": 2.12
+    },
+    {
+      "month": "Nov 26",
+      "isoMonth": "2026-11",
+      "ffr": 4,
+      "biRate": 6,
+      "creditGrowthYoY": 13.79,
+      "inflationHeadlineYoY": 3.01,
+      "inflationCoreYoY": 2.41,
+      "inflationVolatileYoY": 5.23,
+      "ikk": 119.7,
+      "pmi": 54.8,
+      "fxReservesUsdB": 147.9,
+      "tradeBalanceUsdB": 3.12,
+      "usdIdrEndMonth": 18395,
+      "apbnDeficitPctGdp": 1.8
+    },
+    {
+      "month": "Des 26",
+      "isoMonth": "2026-12",
+      "ffr": 4.25,
+      "biRate": 6.25,
+      "creditGrowthYoY": 13.79,
+      "inflationHeadlineYoY": 3.01,
+      "inflationCoreYoY": 2.41,
+      "inflationVolatileYoY": 5.23,
+      "ikk": 119.7,
+      "pmi": 54.8,
+      "fxReservesUsdB": 147.9,
+      "tradeBalanceUsdB": 1.65,
+      "usdIdrEndMonth": 18420,
+      "apbnDeficitPctGdp": 1.8
+    }
+  ],
+  "curatedIndicators": {
+    "pdbYoY": {
+      "value": 5.47,
+      "previousValue": 5.04,
+      "period": "Q3-2026",
+      "source": "BPS-Statistics Indonesia",
+      "periodYYYYMM": "2026-Q3",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://www.bps.go.id/en/pressrelease/2026/11/05/169700/indonesia-s-economic-growth-in-q3-2026-was-5-47-percent--y-on-y-.html",
+      "verifiedAt": "2026-12-19"
+    },
+    "pmi": {
+      "value": 54.8,
+      "previousValue": 54,
+      "period": "November 2026",
+      "source": "S&P Global",
+      "periodYYYYMM": "2026-11",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20261202150907-17-790518/breaking-ihsg-turun-1-ini-penyebabnya",
+      "verifiedAt": "2026-12-19"
+    },
+    "ikk": {
+      "value": 119.7,
+      "previousValue": 119.9,
+      "period": "November 2026",
+      "source": "Bank Indonesia",
+      "periodYYYYMM": "2026-11",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826726.aspx",
+      "verifiedAt": "2026-12-19"
+    },
+    "iprYoY": {
+      "value": 1.2,
+      "previousValue": 3.7,
+      "period": "November 2026",
+      "source": "Bank Indonesia",
+      "periodYYYYMM": "2026-11",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://www.bi.go.id:443/id/publikasi/ruang-media/news-release",
+      "verifiedAt": "2026-12-19"
+    },
+    "biRate": {
+      "value": 6.25,
+      "previousValue": 6,
+      "period": "Desember 2026",
+      "source": "Bank Indonesia",
+      "periodYYYYMM": "2026-12",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+      "verifiedAt": "2026-12-19"
+    },
+    "inflation": {
+      "headlineYoY": 3.01,
+      "previousHeadlineYoY": 3.23,
+      "coreYoY": 2.41,
+      "volatileFoodYoY": 5.23,
+      "period": "November 2026",
+      "source": "BPS",
+      "periodYYYYMM": "2026-11",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://www.bps.go.id",
+      "verifiedAt": "2026-12-19"
+    },
+    "creditGrowthYoY": {
+      "value": 13.79,
+      "previousValue": 10.6,
+      "period": "November 2026",
+      "source": "Bank Indonesia",
+      "periodYYYYMM": "2026-11",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://pusatdata.kontan.co.id/infografik/298/BI-Rate-Naik-Menjadi-625-pada-Desember-2026",
+      "verifiedAt": "2026-12-19"
+    },
+    "nplGross": {
+      "value": 2.09,
+      "previousValue": 2.28,
+      "period": "Juni 2026",
+      "source": "OJK",
+      "periodYYYYMM": "2026-06",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://www.cnbcindonesia.com/market/20260803161432-17-756159/ojk-ungkap-kredit-perbankan-juni-2026-tumbuh-1267",
+      "verifiedAt": "2026-12-19"
+    },
+    "fxReserves": {
+      "valueUsdB": 147.9,
+      "previousValueUsdB": 146.8,
+      "monthsOfImports": 5.2,
+      "period": "November 2026",
+      "source": "Bank Indonesia",
+      "periodYYYYMM": "2026-11",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://epaper.bisnis.com/articles/read/20261208/245/2027582/memompa-cadangan-devisa",
+      "verifiedAt": "2026-12-19"
+    },
+    "tradeBalance": {
+      "valueUsdB": 1.65,
+      "previousValueUsdB": 3.36,
+      "consecutiveSurplusMonths": 79,
+      "period": "Oktober 2026",
+      "source": "BPS",
+      "periodYYYYMM": "2026-10",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://pusatdata.kontan.co.id/infografik/238/Nilai-tukar-rupiah-berada-dalam-tren-pelemahan-sejak-awal-tahun-hingga-Mei-2026",
+      "verifiedAt": "2026-12-19"
+    },
+    "apbnDeficitPctGdp": {
+      "value": 1.8,
+      "previousValue": 1.47,
+      "period": "November 2026",
+      "source": "Kementerian Keuangan",
+      "periodYYYYMM": "2026-11",
+      "verificationStatus": "AUTO-GROUNDED",
+      "sourceUrl": "https://amp.kontan.co.id/news/defisit-apbn-2026-rp-464-t-per-november-menkeu-belanja-bakal-melonjak-pada-desember",
+      "verifiedAt": "2026-12-19"
+    },
+    "ffr": {
+      "value": 4.25,
+      "previousValue": 4,
+      "period": "18 Des 2026",
+      "source": "Federal Reserve (FRED DFEDTARU)"
+    },
+    "ust10y": {
+      "value": 4.9,
+      "previousValue": 4.84,
+      "period": "16 Des 2026",
+      "source": "US Treasury (FRED DGS10)"
+    }
+  }
+}

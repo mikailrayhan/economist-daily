@@ -1,0 +1,302 @@
+[
+  {
+    "id": "inflasi-bps-des-2026",
+    "title": "Inflasi IHK Desember 2026",
+    "institution": "BPS",
+    "releaseDate": "2027-01-04",
+    "pillar": "moneter",
+    "previousActual": "2,18% YoY",
+    "consensus": "2,30% YoY",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "cadev-bi-des-2026",
+    "title": "Cadangan Devisa Desember 2026",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-01-07",
+    "pillar": "eksternal",
+    "previousActual": "USD 151,8 M",
+    "consensus": "USD 152,2 M",
+    "importance": "Menengah"
+  },
+  {
+    "id": "neraca-dagang-des-2026",
+    "title": "Neraca Perdagangan Desember 2026",
+    "institution": "BPS",
+    "releaseDate": "2027-01-15",
+    "pillar": "eksternal",
+    "previousActual": "Surplus USD 3,12 M",
+    "consensus": "Surplus USD 2,90 M",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "rdg-bi-jan-2027",
+    "title": "Rapat Dewan Gubernur (RDG) BI Januari",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-01-20",
+    "pillar": "moneter",
+    "previousActual": "5,50%",
+    "consensus": "Pantau Kurs & The Fed",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "fomc-jan-2027",
+    "title": "Keputusan Suku Bunga FOMC The Fed",
+    "institution": "Federal Reserve",
+    "releaseDate": "2027-01-27",
+    "pillar": "global",
+    "previousActual": "Sesuai FRED DFEDTARU",
+    "consensus": "Pantau Dot Plot",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "inflasi-bps-jan-2027",
+    "title": "Inflasi IHK Januari 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-02-01",
+    "pillar": "moneter",
+    "previousActual": "Rilis BPS Bulan Lalu",
+    "consensus": "Dalam Sasaran BI",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "pdb-bps-q4-2026",
+    "title": "Pertumbuhan PDB Triwulan IV & FY 2026",
+    "institution": "BPS",
+    "releaseDate": "2027-02-05",
+    "pillar": "riil",
+    "previousActual": "5,08% YoY (Q3)",
+    "consensus": "Sekitar 5,05% YoY",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "cadev-bi-jan-2027",
+    "title": "Cadangan Devisa Januari 2027",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-02-08",
+    "pillar": "eksternal",
+    "previousActual": "Rilis BI Bulan Lalu",
+    "consensus": "Di Atas 6 Bulan Impor",
+    "importance": "Menengah"
+  },
+  {
+    "id": "neraca-dagang-jan-2027",
+    "title": "Neraca Perdagangan Januari 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-02-15",
+    "pillar": "eksternal",
+    "previousActual": "Rilis BPS Bulan Lalu",
+    "consensus": "Surplus Berlanjut",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "rdg-bi-feb-2027",
+    "title": "Rapat Dewan Gubernur (RDG) BI Februari",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-02-17",
+    "pillar": "moneter",
+    "previousActual": "BI-Rate Terbaru",
+    "consensus": "Pro-Stabilitas",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "inflasi-bps-feb-2027",
+    "title": "Inflasi IHK Februari 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-03-01",
+    "pillar": "moneter",
+    "previousActual": "Rilis BPS Bulan Lalu",
+    "consensus": "Pantau Pangan Ramadan",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "cadev-bi-feb-2027",
+    "title": "Cadangan Devisa Februari 2027",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-03-08",
+    "pillar": "eksternal",
+    "previousActual": "Rilis BI Bulan Lalu",
+    "consensus": "Stabil Tinggi",
+    "importance": "Menengah"
+  },
+  {
+    "id": "neraca-dagang-feb-2027",
+    "title": "Neraca Perdagangan Februari 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-03-15",
+    "pillar": "eksternal",
+    "previousActual": "Rilis BPS Bulan Lalu",
+    "consensus": "Surplus Berlanjut",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "fomc-mar-2027",
+    "title": "Keputusan Suku Bunga FOMC & SEP Maret",
+    "institution": "Federal Reserve",
+    "releaseDate": "2027-03-17",
+    "pillar": "global",
+    "previousActual": "FFR Terbaru",
+    "consensus": "Pembaruan Proyeksi SEP",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "rdg-bi-mar-2027",
+    "title": "Rapat Dewan Gubernur (RDG) BI Maret",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-03-17",
+    "pillar": "moneter",
+    "previousActual": "BI-Rate Terbaru",
+    "consensus": "Pantau Keputusan FOMC",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "inflasi-bps-mar-2027",
+    "title": "Inflasi IHK Maret 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-04-01",
+    "pillar": "moneter",
+    "previousActual": "Rilis BPS Bulan Lalu",
+    "consensus": "Dalam Sasaran BI",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "cadev-bi-mar-2027",
+    "title": "Cadangan Devisa Maret 2027",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-04-07",
+    "pillar": "eksternal",
+    "previousActual": "Rilis BI Bulan Lalu",
+    "consensus": "Stabil Tinggi",
+    "importance": "Menengah"
+  },
+  {
+    "id": "neraca-dagang-mar-2027",
+    "title": "Neraca Perdagangan Maret 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-04-15",
+    "pillar": "eksternal",
+    "previousActual": "Rilis BPS Bulan Lalu",
+    "consensus": "Surplus Berlanjut",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "rdg-bi-apr-2027",
+    "title": "Rapat Dewan Gubernur (RDG) BI April",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-04-21",
+    "pillar": "moneter",
+    "previousActual": "BI-Rate Terbaru",
+    "consensus": "Pantau Inflasi & Kurs",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "fomc-apr-2027",
+    "title": "Keputusan Suku Bunga FOMC The Fed",
+    "institution": "Federal Reserve",
+    "releaseDate": "2027-04-28",
+    "pillar": "global",
+    "previousActual": "FFR Terbaru",
+    "consensus": "Pantau Data PCE AS",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "inflasi-bps-apr-2027",
+    "title": "Inflasi IHK April 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-05-03",
+    "pillar": "moneter",
+    "previousActual": "Rilis BPS Bulan Lalu",
+    "consensus": "Dalam Sasaran BI",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "pdb-bps-q1-2027",
+    "title": "Pertumbuhan PDB Triwulan I 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-05-05",
+    "pillar": "riil",
+    "previousActual": "PDB Q4 2026",
+    "consensus": "Sekitar 5,0% YoY",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "cadev-bi-apr-2027",
+    "title": "Cadangan Devisa April 2027",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-05-07",
+    "pillar": "eksternal",
+    "previousActual": "Rilis BI Bulan Lalu",
+    "consensus": "Stabil Tinggi",
+    "importance": "Menengah"
+  },
+  {
+    "id": "neraca-dagang-apr-2027",
+    "title": "Neraca Perdagangan April 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-05-17",
+    "pillar": "eksternal",
+    "previousActual": "Rilis BPS Bulan Lalu",
+    "consensus": "Surplus Berlanjut",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "rdg-bi-mei-2027",
+    "title": "Rapat Dewan Gubernur (RDG) BI Mei",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-05-19",
+    "pillar": "moneter",
+    "previousActual": "BI-Rate Terbaru",
+    "consensus": "Pantau Stabilitas Rupiah",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "inflasi-bps-mei-2027",
+    "title": "Inflasi IHK Mei 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-06-02",
+    "pillar": "moneter",
+    "previousActual": "Rilis BPS Bulan Lalu",
+    "consensus": "Dalam Sasaran BI",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "cadev-bi-mei-2027",
+    "title": "Cadangan Devisa Mei 2027",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-06-07",
+    "pillar": "eksternal",
+    "previousActual": "Rilis BI Bulan Lalu",
+    "consensus": "Stabil Tinggi",
+    "importance": "Menengah"
+  },
+  {
+    "id": "fomc-jun-2027",
+    "title": "Keputusan Suku Bunga FOMC & SEP Juni",
+    "institution": "Federal Reserve",
+    "releaseDate": "2027-06-09",
+    "pillar": "global",
+    "previousActual": "FFR Terbaru",
+    "consensus": "Pembaruan Dot Plot",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "neraca-dagang-mei-2027",
+    "title": "Neraca Perdagangan Mei 2027",
+    "institution": "BPS",
+    "releaseDate": "2027-06-15",
+    "pillar": "eksternal",
+    "previousActual": "Rilis BPS Bulan Lalu",
+    "consensus": "Surplus Berlanjut",
+    "importance": "Tinggi"
+  },
+  {
+    "id": "rdg-bi-jun-2027",
+    "title": "Rapat Dewan Gubernur (RDG) BI Juni",
+    "institution": "Bank Indonesia",
+    "releaseDate": "2027-06-16",
+    "pillar": "moneter",
+    "previousActual": "BI-Rate Terbaru",
+    "consensus": "Pantau Arah FOMC",
+    "importance": "Tinggi"
+  }
+]
