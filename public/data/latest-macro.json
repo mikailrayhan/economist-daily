@@ -1,14 +1,14 @@
 {
   "meta": {
-    "asOfTimestamp": "2026-12-22T06:31:48+07:00",
-    "asOfDate": "2026-12-22",
-    "displayDate": "22 Desember 2026",
-    "displayTime": "06:31 WIB",
+    "asOfTimestamp": "2026-12-23T06:32:33+07:00",
+    "asOfDate": "2026-12-23",
+    "displayDate": "23 Desember 2026",
+    "displayTime": "06:32 WIB",
     "mode": "live",
     "version": "1.0"
   },
   "morningBrief": {
-    "headline": "BI Perkuat Pertahanan Rupiah di Tengah Siklus Hawkish The Fed",
+    "headline": "BI-Rate Terkerek ke 6,25 Persen: Meredam Tekanan Eksternal dan Menjaga Stabilitas Rupiah",
     "statuses": {
       "monetaryStance": {
         "label": "Stance Moneter",
@@ -17,8 +17,8 @@
       },
       "externalPressure": {
         "label": "Tekanan Eksternal",
-        "value": "Tinggi",
-        "tone": "warning"
+        "value": "Tinggi (Broad USD 125,88)",
+        "tone": "danger"
       },
       "inflationZone": {
         "label": "Zona Inflasi",
@@ -26,15 +26,19 @@
         "tone": "safe"
       }
     },
-    "summary": "Bank Indonesia resmi menaikkan BI Rate sebesar 25 basis poin menjadi 6,25 persen guna meredam volatilitas nilai tukar rupiah serta mengantisipasi kenaikan lanjutan suku bunga The Fed. Langkah preventif ini krusial untuk menjaga inflasi barang impor tetap dalam sasaran sembari memanfaatkan cadangan devisa sebesar 147,9 miliar dolar AS sebagai bantalan stabilitas. Meski suku bunga naik, kebijakan makroprudensial yang akomodatif tetap dipertahankan untuk menopang pertumbuhan ekonomi di tengah defisit APBN yang terjaga di level 1,80 persen PDB.",
+    "summary": "Bank Indonesia memutuskan menaikkan BI-Rate sebesar 25 bps menjadi 6,25% pada Desember 2026 guna memperkuat stabilitas nilai tukar Rupiah di tengah gejolak eksternal dan pergerakan Fed Funds Rate. Langkah pre-emptive ini ditempuh untuk mengendalikan inflasi IHK di level 3,01% secara YoY sekaligus meredam risiko imported inflation pada 2027. Di sisi lain, ketahanan sektor eksternal tetap terjaga dengan ditopang cadangan devisa yang kuat sebesar USD 147,9 miliar dan defisit APBN yang terkendali pada posisi 1,80% terhadap PDB.",
     "sources": [
       {
         "name": "Bank Indonesia",
         "url": "https://www.bi.go.id/en/iru/highlight-news/Pages/BI-Rate-Raised-25-bps-to-6,25-Strengthening-Stability,-Supporting-Economic-Growth.aspx"
       },
       {
-        "name": "Bisnis Indonesia",
-        "url": "https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-625-di-desember-2026"
+        "name": "CNBC Indonesia",
+        "url": "https://www.cnbcindonesia.com/news/20261103104715-4-781813/tekanan-inflasi-mengkhawatirkan-ekonom-ramal-bi-rate-naik-bulan-ini"
+      },
+      {
+        "name": "Bisnis.com",
+        "url": "https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-jadi-625-di-desember-2026"
       },
       {
         "name": "Kontan",
@@ -44,17 +48,13 @@
   },
   "dailyPulse": {
     "usdIdr": {
-      "value": 18380,
-      "previousValue": 18420,
+      "value": 18430,
+      "previousValue": 18380,
       "unit": "IDR",
       "sourceLabel": "Ref. Pasar ECB (Frankfurter)",
-      "period": "21 Des 2026",
+      "period": "22 Des 2026",
       "sourceUrl": "https://www.frankfurter.dev",
       "sparkline30d": [
-        {
-          "date": "10 Nov",
-          "value": 18062
-        },
         {
           "date": "11 Nov",
           "value": 18175
@@ -170,6 +170,10 @@
         {
           "date": "21 Des",
           "value": 18380
+        },
+        {
+          "date": "22 Des",
+          "value": 18430
         }
       ]
     },
@@ -177,14 +181,10 @@
       "value": 8.03,
       "previousValue": 7.25,
       "unit": "%",
-      "sourceLabel": "Kementerian Keuangan & FRED DGS10",
+      "sourceLabel": "Kementerian Keuangan / Bisnis.com & FRED DGS10",
       "period": "12 Desember 2026",
-      "sourceUrl": "https://market.bisnis.com/read/20261214/92/2029381/yield-sbn-tertinggi-sejak-pandemi-kemenkeu-ramal-turun-pada-januari-2027",
+      "sourceUrl": "https://market.bisnis.com/read/20261214/92/2029374/yield-sbn-tinggi-kemenkeu-tak-lelang-tambahan-2026-maupun-prefunding-2027/2",
       "sparkline30d": [
-        {
-          "date": "23 Nov",
-          "value": 6.77
-        },
         {
           "date": "24 Nov",
           "value": 6.79
@@ -300,10 +300,14 @@
         {
           "date": "22 Des",
           "value": 8.03
+        },
+        {
+          "date": "23 Des",
+          "value": 8.03
         }
       ],
-      "ust10yValue": 4.98,
-      "ust10yPreviousValue": 4.99
+      "ust10yValue": 5.02,
+      "ust10yPreviousValue": 4.98
     },
     "dxy": {
       "value": 125.88,
@@ -566,17 +570,13 @@
       ]
     },
     "ihsg": {
-      "value": 5191.5,
-      "previousValue": 5061.3,
+      "value": 5191.8,
+      "previousValue": 5191.5,
       "unit": "Poin",
       "sourceLabel": "BEI (^JKSE)",
-      "period": "18 Des 2026",
+      "period": "21 Des 2026",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EJKSE",
       "sparkline30d": [
-        {
-          "date": "09 Nov",
-          "value": 5073.8
-        },
         {
           "date": "10 Nov",
           "value": 5125.7
@@ -692,6 +692,10 @@
         {
           "date": "18 Des",
           "value": 5191.5
+        },
+        {
+          "date": "21 Des",
+          "value": 5191.8
         }
       ]
     }
@@ -928,7 +932,7 @@
       "pmi": 54.8,
       "fxReservesUsdB": 147.9,
       "tradeBalanceUsdB": 1.65,
-      "usdIdrEndMonth": 18380,
+      "usdIdrEndMonth": 18430,
       "apbnDeficitPctGdp": 1.8
     }
   ],
@@ -1050,13 +1054,13 @@
     "ffr": {
       "value": 4.25,
       "previousValue": 4,
-      "period": "21 Des 2026",
+      "period": "22 Des 2026",
       "source": "Federal Reserve (FRED DFEDTARU)"
     },
     "ust10y": {
-      "value": 4.98,
-      "previousValue": 4.99,
-      "period": "18 Des 2026",
+      "value": 5.02,
+      "previousValue": 4.98,
+      "period": "21 Des 2026",
       "source": "US Treasury (FRED DGS10)"
     }
   }
