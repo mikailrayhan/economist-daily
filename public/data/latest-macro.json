@@ -1,14 +1,14 @@
 {
   "meta": {
-    "asOfTimestamp": "2026-12-23T06:32:33+07:00",
-    "asOfDate": "2026-12-23",
-    "displayDate": "23 Desember 2026",
-    "displayTime": "06:32 WIB",
+    "asOfTimestamp": "2026-12-24T06:34:59+07:00",
+    "asOfDate": "2026-12-24",
+    "displayDate": "24 Desember 2026",
+    "displayTime": "06:34 WIB",
     "mode": "live",
     "version": "1.0"
   },
   "morningBrief": {
-    "headline": "BI-Rate Terkerek ke 6,25 Persen: Meredam Tekanan Eksternal dan Menjaga Stabilitas Rupiah",
+    "headline": "Bank Indonesia Kerek BI-Rate Menjadi 6,25 Persen Demi Menjaga Stabilitas Rupiah di Tengah Tekanan Global",
     "statuses": {
       "monetaryStance": {
         "label": "Stance Moneter",
@@ -17,8 +17,8 @@
       },
       "externalPressure": {
         "label": "Tekanan Eksternal",
-        "value": "Tinggi (Broad USD 125,88)",
-        "tone": "danger"
+        "value": "Tinggi",
+        "tone": "warning"
       },
       "inflationZone": {
         "label": "Zona Inflasi",
@@ -26,7 +26,7 @@
         "tone": "safe"
       }
     },
-    "summary": "Bank Indonesia memutuskan menaikkan BI-Rate sebesar 25 bps menjadi 6,25% pada Desember 2026 guna memperkuat stabilitas nilai tukar Rupiah di tengah gejolak eksternal dan pergerakan Fed Funds Rate. Langkah pre-emptive ini ditempuh untuk mengendalikan inflasi IHK di level 3,01% secara YoY sekaligus meredam risiko imported inflation pada 2027. Di sisi lain, ketahanan sektor eksternal tetap terjaga dengan ditopang cadangan devisa yang kuat sebesar USD 147,9 miliar dan defisit APBN yang terkendali pada posisi 1,80% terhadap PDB.",
+    "summary": "Bank Indonesia resmi menaikkan BI-Rate sebesar 25 basis poin menjadi 6,25 persen pada Desember 2026 sebagai langkah pre-emptive untuk meredam imported inflation dan menjaga stabilitas nilai tukar Rupiah di level Rp18.426 per dolar AS. Kebijakan moneter ketat ini diambil di tengah kenaikan Fed Funds Rate ke level 4,25 persen serta tekanan eksternal yang dipicu oleh tingginya ketidakpastian global. Kendati demikian, posisi cadangan devisa yang kuat sebesar USD 147,9 miliar dan defisit APBN yang terjaga di level 1,80 persen PDB memberikan bantalan fiskal yang memadai bagi ketahanan makroekonomi nasional.",
     "sources": [
       {
         "name": "Bank Indonesia",
@@ -38,7 +38,7 @@
       },
       {
         "name": "Bisnis.com",
-        "url": "https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-jadi-625-di-desember-2026"
+        "url": "https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-625-di-desember-2026"
       },
       {
         "name": "Kontan",
@@ -48,17 +48,13 @@
   },
   "dailyPulse": {
     "usdIdr": {
-      "value": 18430,
-      "previousValue": 18380,
+      "value": 18426,
+      "previousValue": 18430,
       "unit": "IDR",
       "sourceLabel": "Ref. Pasar ECB (Frankfurter)",
-      "period": "22 Des 2026",
+      "period": "23 Des 2026",
       "sourceUrl": "https://www.frankfurter.dev",
       "sparkline30d": [
-        {
-          "date": "11 Nov",
-          "value": 18175
-        },
         {
           "date": "12 Nov",
           "value": 18253
@@ -174,21 +170,21 @@
         {
           "date": "22 Des",
           "value": 18430
+        },
+        {
+          "date": "23 Des",
+          "value": 18426
         }
       ]
     },
     "sbn10y": {
-      "value": 8.03,
-      "previousValue": 7.25,
+      "value": 8.13,
+      "previousValue": 8.03,
       "unit": "%",
-      "sourceLabel": "Kementerian Keuangan / Bisnis.com & FRED DGS10",
-      "period": "12 Desember 2026",
-      "sourceUrl": "https://market.bisnis.com/read/20261214/92/2029374/yield-sbn-tinggi-kemenkeu-tak-lelang-tambahan-2026-maupun-prefunding-2027/2",
+      "sourceLabel": "Trading Economics & FRED DGS10",
+      "period": "22 Desember 2026",
+      "sourceUrl": "https://de.tradingeconomics.com/indonesia/government-bond-yield",
       "sparkline30d": [
-        {
-          "date": "24 Nov",
-          "value": 6.79
-        },
         {
           "date": "25 Nov",
           "value": 6.8
@@ -304,10 +300,14 @@
         {
           "date": "23 Des",
           "value": 8.03
+        },
+        {
+          "date": "24 Des",
+          "value": 8.13
         }
       ],
       "ust10yValue": 5.02,
-      "ust10yPreviousValue": 4.98
+      "ust10yPreviousValue": 5.02
     },
     "dxy": {
       "value": 125.88,
@@ -440,33 +440,13 @@
       ]
     },
     "brent": {
-      "value": 83.33,
-      "previousValue": 84.28,
+      "value": 93.05,
+      "previousValue": 92.01,
       "unit": "USD/barel",
       "sourceLabel": "FRED DCOILBRENTEU",
-      "period": "15 Des 2026",
+      "period": "22 Des 2026",
       "sourceUrl": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
       "sparkline30d": [
-        {
-          "date": "04 Nov",
-          "value": 91.84
-        },
-        {
-          "date": "05 Nov",
-          "value": 97.96
-        },
-        {
-          "date": "06 Nov",
-          "value": 97.83
-        },
-        {
-          "date": "09 Nov",
-          "value": 91.03
-        },
-        {
-          "date": "10 Nov",
-          "value": 90.16
-        },
         {
           "date": "11 Nov",
           "value": 92.14
@@ -566,6 +546,26 @@
         {
           "date": "15 Des",
           "value": 83.33
+        },
+        {
+          "date": "16 Des",
+          "value": 85.39
+        },
+        {
+          "date": "17 Des",
+          "value": 92.59
+        },
+        {
+          "date": "18 Des",
+          "value": 90.39
+        },
+        {
+          "date": "21 Des",
+          "value": 92.01
+        },
+        {
+          "date": "22 Des",
+          "value": 93.05
         }
       ]
     },
@@ -932,7 +932,7 @@
       "pmi": 54.8,
       "fxReservesUsdB": 147.9,
       "tradeBalanceUsdB": 1.65,
-      "usdIdrEndMonth": 18430,
+      "usdIdrEndMonth": 18426,
       "apbnDeficitPctGdp": 1.8
     }
   ],
@@ -1054,13 +1054,13 @@
     "ffr": {
       "value": 4.25,
       "previousValue": 4,
-      "period": "22 Des 2026",
+      "period": "23 Des 2026",
       "source": "Federal Reserve (FRED DFEDTARU)"
     },
     "ust10y": {
       "value": 5.02,
-      "previousValue": 4.98,
-      "period": "21 Des 2026",
+      "previousValue": 5.02,
+      "period": "22 Des 2026",
       "source": "US Treasury (FRED DGS10)"
     }
   }
