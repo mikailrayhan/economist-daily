@@ -1,14 +1,14 @@
 {
   "meta": {
-    "asOfTimestamp": "2026-12-24T06:34:59+07:00",
-    "asOfDate": "2026-12-24",
-    "displayDate": "24 Desember 2026",
-    "displayTime": "06:34 WIB",
+    "asOfTimestamp": "2026-12-25T06:36:06+07:00",
+    "asOfDate": "2026-12-25",
+    "displayDate": "25 Desember 2026",
+    "displayTime": "06:36 WIB",
     "mode": "live",
     "version": "1.0"
   },
   "morningBrief": {
-    "headline": "Bank Indonesia Kerek BI-Rate Menjadi 6,25 Persen Demi Menjaga Stabilitas Rupiah di Tengah Tekanan Global",
+    "headline": "BI-Rate Naik ke 6,25 Persen: Meredam Tekanan Eksternal dan Menjaga Stabilitas Rupiah",
     "statuses": {
       "monetaryStance": {
         "label": "Stance Moneter",
@@ -17,16 +17,16 @@
       },
       "externalPressure": {
         "label": "Tekanan Eksternal",
-        "value": "Tinggi",
+        "value": "Tinggi (Fed Funds Rate 4,25%, USD/IDR Rp18.429)",
         "tone": "warning"
       },
       "inflationZone": {
         "label": "Zona Inflasi",
-        "value": "Terkendali (3,01% YoY)",
+        "value": "Terkendali (IHK YoY 3,01%, Target 2,5±1%)",
         "tone": "safe"
       }
     },
-    "summary": "Bank Indonesia resmi menaikkan BI-Rate sebesar 25 basis poin menjadi 6,25 persen pada Desember 2026 sebagai langkah pre-emptive untuk meredam imported inflation dan menjaga stabilitas nilai tukar Rupiah di level Rp18.426 per dolar AS. Kebijakan moneter ketat ini diambil di tengah kenaikan Fed Funds Rate ke level 4,25 persen serta tekanan eksternal yang dipicu oleh tingginya ketidakpastian global. Kendati demikian, posisi cadangan devisa yang kuat sebesar USD 147,9 miliar dan defisit APBN yang terjaga di level 1,80 persen PDB memberikan bantalan fiskal yang memadai bagi ketahanan makroekonomi nasional.",
+    "summary": "Bank Indonesia resmi menaikkan BI-Rate sebesar 25 basis poin menjadi 6,25 persen guna memperkuat stabilisasi nilai tukar rupiah di tengah lonjakan Fed Funds Rate ke level 4,25 persen dan kurs USD/IDR yang berada di kisaran Rp18.429. Kebijakan moneter yang ketat ini juga berfungsi sebagai langkah pre-emptive untuk meredam risiko imported inflation, sementara inflasi IHK tetap terjaga di level 3,01 persen secara tahunan. Didukung oleh cadangan devisa sebesar USD 147,9 miliar dan defisit APBN yang terkendali pada 1,80 persen PDB, bank sentral optimistis stabilitas makroekonomi domestik tetap resilien menghadapi ketidakpastian global.",
     "sources": [
       {
         "name": "Bank Indonesia",
@@ -42,23 +42,19 @@
       },
       {
         "name": "Kontan",
-        "url": "https://pusatdata.kontan.co.id/infografik/298/BI-Rate-Naik-Menjadi-625-pada-Desember-2026"
+        "url": "https://pusatdata.kontan.co.id/infografik/298/BI-Rate-Naik-Menjadi-6,25-pada-Desember-2026"
       }
     ]
   },
   "dailyPulse": {
     "usdIdr": {
-      "value": 18426,
-      "previousValue": 18430,
+      "value": 18429,
+      "previousValue": 18426,
       "unit": "IDR",
       "sourceLabel": "Ref. Pasar ECB (Frankfurter)",
-      "period": "23 Des 2026",
+      "period": "24 Des 2026",
       "sourceUrl": "https://www.frankfurter.dev",
       "sparkline30d": [
-        {
-          "date": "12 Nov",
-          "value": 18253
-        },
         {
           "date": "13 Nov",
           "value": 18245
@@ -174,6 +170,10 @@
         {
           "date": "23 Des",
           "value": 18426
+        },
+        {
+          "date": "24 Des",
+          "value": 18429
         }
       ]
     },
@@ -183,12 +183,8 @@
       "unit": "%",
       "sourceLabel": "Trading Economics & FRED DGS10",
       "period": "22 Desember 2026",
-      "sourceUrl": "https://de.tradingeconomics.com/indonesia/government-bond-yield",
+      "sourceUrl": "https://pt.tradingeconomics.com/indonesia/government-bond-yield",
       "sparkline30d": [
-        {
-          "date": "25 Nov",
-          "value": 6.8
-        },
         {
           "date": "26 Nov",
           "value": 6.78
@@ -303,6 +299,10 @@
         },
         {
           "date": "24 Des",
+          "value": 8.13
+        },
+        {
+          "date": "25 Des",
           "value": 8.13
         }
       ],
@@ -570,21 +570,13 @@
       ]
     },
     "ihsg": {
-      "value": 5191.8,
-      "previousValue": 5191.5,
+      "value": 5189.2,
+      "previousValue": 5186.5,
       "unit": "Poin",
       "sourceLabel": "BEI (^JKSE)",
-      "period": "21 Des 2026",
+      "period": "23 Des 2026",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EJKSE",
       "sparkline30d": [
-        {
-          "date": "10 Nov",
-          "value": 5125.7
-        },
-        {
-          "date": "11 Nov",
-          "value": 5115
-        },
         {
           "date": "12 Nov",
           "value": 5250.9
@@ -696,6 +688,14 @@
         {
           "date": "21 Des",
           "value": 5191.8
+        },
+        {
+          "date": "22 Des",
+          "value": 5186.5
+        },
+        {
+          "date": "23 Des",
+          "value": 5189.2
         }
       ]
     }
@@ -932,30 +932,30 @@
       "pmi": 54.8,
       "fxReservesUsdB": 147.9,
       "tradeBalanceUsdB": 1.65,
-      "usdIdrEndMonth": 18426,
+      "usdIdrEndMonth": 18429,
       "apbnDeficitPctGdp": 1.8
     }
   ],
   "curatedIndicators": {
     "pdbYoY": {
       "value": 5.47,
-      "previousValue": 5.04,
+      "previousValue": 5.29,
       "period": "Triwulan III 2026",
-      "source": "BPS",
+      "source": "BPS-Statistics Indonesia",
       "periodYYYYMM": "2026-Q3",
       "verificationStatus": "AUTO-GROUNDED",
       "sourceUrl": "https://www.bps.go.id/en/pressrelease/2026/11/05/169700/indonesia-s-economic-growth-in-q3-2026-was-5-47-percent--y-on-y-.html",
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-25"
     },
     "pmi": {
       "value": 54.8,
       "previousValue": 54,
       "period": "November 2026",
-      "source": "S&P Global",
+      "source": "Kontan / S&P Global",
       "periodYYYYMM": "2026-11",
       "verificationStatus": "AUTO-GROUNDED",
-      "sourceUrl": "https://www.cnbcindonesia.com/market/20261202150907-17-790518/breaking-ihsg-turun-1-ini-penyebabnya",
-      "verifiedAt": "2026-12-22"
+      "sourceUrl": "https://nasional.kontan.co.id/news/tertinggi-dalam-5-tahun-pmi-manufaktur-indonesia-naik-ke-548-pada-november-2026",
+      "verifiedAt": "2026-12-25"
     },
     "ikk": {
       "value": 119.7,
@@ -964,8 +964,8 @@
       "source": "Bank Indonesia",
       "periodYYYYMM": "2026-11",
       "verificationStatus": "AUTO-GROUNDED",
-      "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826726.aspx",
-      "verifiedAt": "2026-12-22"
+      "sourceUrl": "https://www.bi.go.id/id/publikasi/laporan/Documents/SK-November-2026.pdf",
+      "verifiedAt": "2026-12-25"
     },
     "iprYoY": {
       "value": 1.2,
@@ -974,8 +974,8 @@
       "source": "Bank Indonesia",
       "periodYYYYMM": "2026-11",
       "verificationStatus": "AUTO-GROUNDED",
-      "sourceUrl": "https://www.bi.go.id:443/id/publikasi/ruang-media/news-release/default.aspx",
-      "verifiedAt": "2026-12-22"
+      "sourceUrl": "https://www.bi.go.id/id/Publikasi/Ruang-Media/news-release/Default.aspx",
+      "verifiedAt": "2026-12-25"
     },
     "biRate": {
       "value": 6.25,
@@ -985,7 +985,7 @@
       "periodYYYYMM": "2026-12",
       "verificationStatus": "AUTO-GROUNDED",
       "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-25"
     },
     "inflation": {
       "headlineYoY": 3.01,
@@ -997,27 +997,27 @@
       "periodYYYYMM": "2026-11",
       "verificationStatus": "AUTO-GROUNDED",
       "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx",
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-25"
     },
     "creditGrowthYoY": {
       "value": 13.79,
       "previousValue": 10.6,
       "period": "November 2026",
-      "source": "Kontan Pusat Data",
+      "source": "Kontan",
       "periodYYYYMM": "2026-11",
       "verificationStatus": "AUTO-GROUNDED",
       "sourceUrl": "https://pusatdata.kontan.co.id/infografik/298/BI-Rate-Naik-Menjadi-625-pada-Desember-2026",
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-25"
     },
     "nplGross": {
       "value": 2.1,
       "previousValue": 2.09,
       "period": "Juli 2026",
-      "source": "Kontan Insight",
+      "source": "Kontan",
       "periodYYYYMM": "2026-07",
       "verificationStatus": "AUTO-GROUNDED",
       "sourceUrl": "https://insight.kontan.co.id/news/nilai-npl-bengkak-meski-rasio-turun",
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-25"
     },
     "fxReserves": {
       "valueUsdB": 147.9,
@@ -1027,34 +1027,34 @@
       "source": "Bank Indonesia",
       "periodYYYYMM": "2026-11",
       "verificationStatus": "AUTO-GROUNDED",
-      "sourceUrl": "https://epaper.bisnis.com/articles/read/20261208/245/2027582/memompa-cadangan-devisa",
-      "verifiedAt": "2026-12-22"
+      "sourceUrl": "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-Desember-2026.aspx",
+      "verifiedAt": "2026-12-25"
     },
     "tradeBalance": {
       "valueUsdB": 1.65,
       "previousValueUsdB": 3.36,
       "consecutiveSurplusMonths": 79,
       "period": "Oktober 2026",
-      "source": "BPS",
+      "source": "Bank Indonesia",
       "periodYYYYMM": "2026-10",
       "verificationStatus": "AUTO-GROUNDED",
-      "sourceUrl": "https://pusatdata.kontan.co.id/infografik/238/Nilai-tukar-rupiah-berada-dalam-tren-pelemahan-sejak-awal-tahun-hingga-Mei-2026",
-      "verifiedAt": "2026-12-22"
+      "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx",
+      "verifiedAt": "2026-12-25"
     },
     "apbnDeficitPctGdp": {
       "value": 1.8,
       "previousValue": 1.47,
       "period": "November 2026",
-      "source": "Kementerian Keuangan RI",
+      "source": "Kementerian Keuangan",
       "periodYYYYMM": "2026-11",
       "verificationStatus": "AUTO-GROUNDED",
-      "sourceUrl": "https://amp.kontan.co.id/news/defisit-apbn-2026-rp-464-t-per-november-menkeu-belanja-bakal-melonjak-pada-desember",
-      "verifiedAt": "2026-12-22"
+      "sourceUrl": "https://ekonomi.bisnis.com/read/20261214/10/2029317/defisit-apbn-tembus-rp4647-triliun-menkeu-gas-pol-belanja-di-desember",
+      "verifiedAt": "2026-12-25"
     },
     "ffr": {
       "value": 4.25,
       "previousValue": 4,
-      "period": "23 Des 2026",
+      "period": "24 Des 2026",
       "source": "Federal Reserve (FRED DFEDTARU)"
     },
     "ust10y": {
