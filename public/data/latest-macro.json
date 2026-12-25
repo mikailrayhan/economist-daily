@@ -1,14 +1,14 @@
 {
   "meta": {
-    "asOfTimestamp": "2026-12-25T06:36:06+07:00",
-    "asOfDate": "2026-12-25",
-    "displayDate": "25 Desember 2026",
-    "displayTime": "06:36 WIB",
+    "asOfTimestamp": "2026-12-26T06:31:23+07:00",
+    "asOfDate": "2026-12-26",
+    "displayDate": "26 Desember 2026",
+    "displayTime": "06:31 WIB",
     "mode": "live",
     "version": "1.0"
   },
   "morningBrief": {
-    "headline": "BI-Rate Naik ke 6,25 Persen: Meredam Tekanan Eksternal dan Menjaga Stabilitas Rupiah",
+    "headline": "BI-Rate Terkerek ke 6,25 Persen: Meredam Tekanan Eksternal dan Menjaga Stabilitas Rupiah",
     "statuses": {
       "monetaryStance": {
         "label": "Stance Moneter",
@@ -17,24 +17,20 @@
       },
       "externalPressure": {
         "label": "Tekanan Eksternal",
-        "value": "Tinggi (Fed Funds Rate 4,25%, USD/IDR Rp18.429)",
+        "value": "Tinggi (Broad USD 125,88, SBN 8,13%)",
         "tone": "warning"
       },
       "inflationZone": {
         "label": "Zona Inflasi",
-        "value": "Terkendali (IHK YoY 3,01%, Target 2,5±1%)",
+        "value": "Terkendali (IHK YoY 3,01%)",
         "tone": "safe"
       }
     },
-    "summary": "Bank Indonesia resmi menaikkan BI-Rate sebesar 25 basis poin menjadi 6,25 persen guna memperkuat stabilisasi nilai tukar rupiah di tengah lonjakan Fed Funds Rate ke level 4,25 persen dan kurs USD/IDR yang berada di kisaran Rp18.429. Kebijakan moneter yang ketat ini juga berfungsi sebagai langkah pre-emptive untuk meredam risiko imported inflation, sementara inflasi IHK tetap terjaga di level 3,01 persen secara tahunan. Didukung oleh cadangan devisa sebesar USD 147,9 miliar dan defisit APBN yang terkendali pada 1,80 persen PDB, bank sentral optimistis stabilitas makroekonomi domestik tetap resilien menghadapi ketidakpastian global.",
+    "summary": "Bank Indonesia menaikkan BI-Rate sebesar 25 basis poin menjadi 6,25 persen guna memperkuat stabilitas nilai tukar Rupiah di tengah ketidakpastian kebijakan The Fed dan penguatan dolar AS. Langkah pengetatan ini didukung oleh cadangan devisa yang kuat sebesar 147,9 miliar dolar Amerika Serikat serta inflasi IHK yang terjaga di level 3,01 persen. Di sisi lain, defisit APBN yang terkendali pada angka 1,80 persen terhadap PDB turut memberikan ruang fiskal yang kredibel untuk memitigasi risiko rambatan eksternal.",
     "sources": [
       {
         "name": "Bank Indonesia",
         "url": "https://www.bi.go.id/en/iru/highlight-news/Pages/BI-Rate-Raised-25-bps-to-6,25-Strengthening-Stability,-Supporting-Economic-Growth.aspx"
-      },
-      {
-        "name": "CNBC Indonesia",
-        "url": "https://www.cnbcindonesia.com/news/20261103104715-4-781813/tekanan-inflasi-mengkhawatirkan-ekonom-ramal-bi-rate-naik-bulan-ini"
       },
       {
         "name": "Bisnis.com",
@@ -43,6 +39,10 @@
       {
         "name": "Kontan",
         "url": "https://pusatdata.kontan.co.id/infografik/298/BI-Rate-Naik-Menjadi-6,25-pada-Desember-2026"
+      },
+      {
+        "name": "CNBC Indonesia",
+        "url": "https://www.cnbcindonesia.com/research/20261214093503-128-793845/inflasi-defisit-apbn-pengangguran-ini-14-rapor-ekonomi-ri-akhir-2026"
       }
     ]
   },
@@ -186,10 +186,6 @@
       "sourceUrl": "https://pt.tradingeconomics.com/indonesia/government-bond-yield",
       "sparkline30d": [
         {
-          "date": "26 Nov",
-          "value": 6.78
-        },
-        {
           "date": "27 Nov",
           "value": 6.81
         },
@@ -303,6 +299,10 @@
         },
         {
           "date": "25 Des",
+          "value": 8.13
+        },
+        {
+          "date": "26 Des",
           "value": 8.13
         }
       ],
@@ -1054,7 +1054,7 @@
     "ffr": {
       "value": 4.25,
       "previousValue": 4,
-      "period": "24 Des 2026",
+      "period": "25 Des 2026",
       "source": "Federal Reserve (FRED DFEDTARU)"
     },
     "ust10y": {
