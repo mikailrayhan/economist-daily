@@ -1,14 +1,14 @@
 {
   "meta": {
-    "asOfTimestamp": "2026-12-26T06:31:23+07:00",
-    "asOfDate": "2026-12-26",
-    "displayDate": "26 Desember 2026",
-    "displayTime": "06:31 WIB",
+    "asOfTimestamp": "2026-12-27T06:27:49+07:00",
+    "asOfDate": "2026-12-27",
+    "displayDate": "27 Desember 2026",
+    "displayTime": "06:27 WIB",
     "mode": "live",
     "version": "1.0"
   },
   "morningBrief": {
-    "headline": "BI-Rate Terkerek ke 6,25 Persen: Meredam Tekanan Eksternal dan Menjaga Stabilitas Rupiah",
+    "headline": "BI-Rate Naik ke 6,25 Persen: Meredam Tekanan Eksternal dan Menjaga Stabilitas Rupiah",
     "statuses": {
       "monetaryStance": {
         "label": "Stance Moneter",
@@ -17,16 +17,16 @@
       },
       "externalPressure": {
         "label": "Tekanan Eksternal",
-        "value": "Tinggi (Broad USD 125,88, SBN 8,13%)",
+        "value": "Waspada Geopolitik & FFR 4,25%",
         "tone": "warning"
       },
       "inflationZone": {
         "label": "Zona Inflasi",
-        "value": "Terkendali (IHK YoY 3,01%)",
+        "value": "Terkendali di 3,01% YoY",
         "tone": "safe"
       }
     },
-    "summary": "Bank Indonesia menaikkan BI-Rate sebesar 25 basis poin menjadi 6,25 persen guna memperkuat stabilitas nilai tukar Rupiah di tengah ketidakpastian kebijakan The Fed dan penguatan dolar AS. Langkah pengetatan ini didukung oleh cadangan devisa yang kuat sebesar 147,9 miliar dolar Amerika Serikat serta inflasi IHK yang terjaga di level 3,01 persen. Di sisi lain, defisit APBN yang terkendali pada angka 1,80 persen terhadap PDB turut memberikan ruang fiskal yang kredibel untuk memitigasi risiko rambatan eksternal.",
+    "summary": "Bank Indonesia menaikkan BI-Rate sebesar 25 bps menjadi 6,25 persen untuk memperkuat stabilitas nilai tukar Rupiah di tengah ketidakpastian global serta mengantisipasi arah suku bunga The Fed di level 4,25 persen. Langkah pre-emptive ini berhasil menjaga inflasi IHK pada level 3,01 persen YoY, didukung oleh cadangan devisa yang kuat sebesar USD 147,9 miliar serta defisit APBN yang terjaga di 1,80 persen PDB. Meskipun kurs USD/IDR berada di kisaran Rp18.429 dan yield SBN 10 tahun mencapai 8,13 persen, bauran kebijakan moneter yang ketat ini memastikan daya tarik aset domestik tetap terjaga.",
     "sources": [
       {
         "name": "Bank Indonesia",
@@ -34,15 +34,15 @@
       },
       {
         "name": "Bisnis.com",
-        "url": "https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-625-di-desember-2026"
-      },
-      {
-        "name": "Kontan",
-        "url": "https://pusatdata.kontan.co.id/infografik/298/BI-Rate-Naik-Menjadi-6,25-pada-Desember-2026"
+        "url": "https://finansial.bisnis.com/read/20261221/90/2031214/bi-rate-625-bauran-kebijakan-bi-dinilai-perkuat-stabilitas-rupiah"
       },
       {
         "name": "CNBC Indonesia",
-        "url": "https://www.cnbcindonesia.com/research/20261214093503-128-793845/inflasi-defisit-apbn-pengangguran-ini-14-rapor-ekonomi-ri-akhir-2026"
+        "url": "https://www.cnbcindonesia.com/opini/20261223151550-14-796828/refleksi-perekonomian-2026-dan-menakar-prospek-2027"
+      },
+      {
+        "name": "Antara News",
+        "url": "https://mataram.antaranews.com/berita/589520/bi-naikkan-bi-rate-25-bps-jadi-625-persen-ini-dampaknya"
       }
     ]
   },
@@ -183,12 +183,8 @@
       "unit": "%",
       "sourceLabel": "Trading Economics & FRED DGS10",
       "period": "22 Desember 2026",
-      "sourceUrl": "https://pt.tradingeconomics.com/indonesia/government-bond-yield",
+      "sourceUrl": "https://de.tradingeconomics.com/indonesia/government-bond-yield",
       "sparkline30d": [
-        {
-          "date": "27 Nov",
-          "value": 6.81
-        },
         {
           "date": "28 Nov",
           "value": 6.82
@@ -303,6 +299,10 @@
         },
         {
           "date": "26 Des",
+          "value": 8.13
+        },
+        {
+          "date": "27 Des",
           "value": 8.13
         }
       ],
@@ -1054,7 +1054,7 @@
     "ffr": {
       "value": 4.25,
       "previousValue": 4,
-      "period": "25 Des 2026",
+      "period": "26 Des 2026",
       "source": "Federal Reserve (FRED DFEDTARU)"
     },
     "ust10y": {
