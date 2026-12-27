@@ -1,25 +1,25 @@
 {
-  "lastReviewed": "2026-12-25",
-  "lastMonthlySync": "2026-12-25",
+  "lastReviewed": "2026-12-28",
+  "lastMonthlySync": "2026-12-28",
   "pdbYoY": {
     "value": 5.47,
     "previousValue": 5.29,
-    "period": "Triwulan III 2026",
+    "period": "Q3 2026",
     "source": "BPS-Statistics Indonesia",
     "periodYYYYMM": "2026-Q3",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://www.bps.go.id/en/pressrelease/2026/11/05/169700/indonesia-s-economic-growth-in-q3-2026-was-5-47-percent--y-on-y-.html",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-28"
   },
   "pmi": {
     "value": 54.8,
     "previousValue": 54,
     "period": "November 2026",
-    "source": "Kontan / S&P Global",
+    "source": "S&P Global",
     "periodYYYYMM": "2026-11",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://nasional.kontan.co.id/news/tertinggi-dalam-5-tahun-pmi-manufaktur-indonesia-naik-ke-548-pada-november-2026",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-28"
   },
   "ikk": {
     "value": 119.7,
@@ -28,8 +28,8 @@
     "source": "Bank Indonesia",
     "periodYYYYMM": "2026-11",
     "verificationStatus": "AUTO-GROUNDED",
-    "sourceUrl": "https://www.bi.go.id/id/publikasi/laporan/Documents/SK-November-2026.pdf",
-    "verifiedAt": "2026-12-25"
+    "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826726.aspx",
+    "verifiedAt": "2026-12-28"
   },
   "iprYoY": {
     "value": 1.2,
@@ -39,7 +39,7 @@
     "periodYYYYMM": "2026-11",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://www.bi.go.id/id/Publikasi/Ruang-Media/news-release/Default.aspx",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-28"
   },
   "biRate": {
     "value": 6.25,
@@ -49,7 +49,7 @@
     "periodYYYYMM": "2026-12",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-28"
   },
   "inflation": {
     "headlineYoY": 3.01,
@@ -61,7 +61,7 @@
     "periodYYYYMM": "2026-11",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-28"
   },
   "creditGrowthYoY": {
     "value": 13.79,
@@ -71,17 +71,17 @@
     "periodYYYYMM": "2026-11",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://pusatdata.kontan.co.id/infografik/298/BI-Rate-Naik-Menjadi-625-pada-Desember-2026",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-28"
   },
   "nplGross": {
     "value": 2.1,
     "previousValue": 2.09,
     "period": "Juli 2026",
-    "source": "Kontan",
+    "source": "Bisnis",
     "periodYYYYMM": "2026-07",
     "verificationStatus": "AUTO-GROUNDED",
-    "sourceUrl": "https://insight.kontan.co.id/news/nilai-npl-bengkak-meski-rasio-turun",
-    "verifiedAt": "2026-12-25"
+    "sourceUrl": "https://finansial.bisnis.com/read/20260907/90/2002051/ojk-kredit-perbankan-tumbuh-1358-per-juli-2026-ada-tekanan-margin-dan-risiko-pasar",
+    "verifiedAt": "2026-12-28"
   },
   "fxReserves": {
     "valueUsdB": 147.9,
@@ -91,8 +91,8 @@
     "source": "Bank Indonesia",
     "periodYYYYMM": "2026-11",
     "verificationStatus": "AUTO-GROUNDED",
-    "sourceUrl": "https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-Desember-2026.aspx",
-    "verifiedAt": "2026-12-25"
+    "sourceUrl": "https://www.bi.go.id/id/iru/highlight-news/Pages/Cadangan-Devisa-November-2026-Meningkat.aspx",
+    "verifiedAt": "2026-12-28"
   },
   "tradeBalance": {
     "valueUsdB": 1.65,
@@ -103,7 +103,7 @@
     "periodYYYYMM": "2026-10",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-28"
   },
   "apbnDeficitPctGdp": {
     "value": 1.8,
@@ -113,6 +113,6 @@
     "periodYYYYMM": "2026-11",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://ekonomi.bisnis.com/read/20261214/10/2029317/defisit-apbn-tembus-rp4647-triliun-menkeu-gas-pol-belanja-di-desember",
-    "verifiedAt": "2026-12-25"
+    "verifiedAt": "2026-12-28"
   }
 }
