@@ -1,14 +1,14 @@
 {
   "meta": {
-    "asOfTimestamp": "2026-12-29T06:37:27+07:00",
-    "asOfDate": "2026-12-29",
-    "displayDate": "29 Desember 2026",
-    "displayTime": "06:37 WIB",
+    "asOfTimestamp": "2026-12-30T06:32:00+07:00",
+    "asOfDate": "2026-12-30",
+    "displayDate": "30 Desember 2026",
+    "displayTime": "06:32 WIB",
     "mode": "live",
     "version": "1.0"
   },
   "morningBrief": {
-    "headline": "BI-Rate Naik ke Level 6,25 Persen: Langkah Preventif Perkuat Stabilitas Rupiah dan Meredam Tekanan Eksternal",
+    "headline": "BI-Rate Dikerek ke Level 6,25 Persen Demi Menjaga Stabilitas Kurs dan Meredam Tekanan Eksternal",
     "statuses": {
       "monetaryStance": {
         "label": "Stance Moneter",
@@ -17,7 +17,7 @@
       },
       "externalPressure": {
         "label": "Tekanan Eksternal",
-        "value": "Tinggi (Broad USD 125,37, FFR 4,25%)",
+        "value": "Tinggi (USD/IDR Rp18.471, FFR 4,25%)",
         "tone": "warning"
       },
       "inflationZone": {
@@ -26,35 +26,35 @@
         "tone": "safe"
       }
     },
-    "summary": "Bank Indonesia menaikkan BI-Rate sebesar 25 bps menjadi 6,25 persen pada Desember 2026 guna meredam tekanan eksternal dari kebijakan The Fed dan menjaga stabilitas nilai tukar Rupiah di level Rp18.448 per dolar AS. Langkah pre-emptive ini didukung oleh cadangan devisa yang kuat sebesar USD 147,9 miliar serta inflasi IHK yang tetap terjaga di zona aman 3,01 persen secara tahunan. Di sisi fiskal, defisit APBN terkendali pada level 1,80 persen terhadap PDB untuk menopang ketahanan makroekonomi domestik.",
+    "summary": "Bank Indonesia menaikkan BI-Rate sebesar 25 bps menjadi 6,25% sebagai langkah pre-emptive untuk memperkuat stabilitas nilai tukar rupiah di tengah tingginya tekanan eksternal dari arah kebijakan The Fed dan penguatan dolar AS. Kebijakan moneter yang ketat ini didukung oleh cadangan devisa yang kuat sebesar USD 147,9 miliar serta inflasi IHK yang tetap terkendali di level 3,01% secara tahunan. Di sisi fiskal, defisit APBN terjaga di level 1,80% terhadap PDB, memberikan ruang makroekonomi yang relatif aman bagi ketahanan domestik.",
     "sources": [
       {
         "name": "Bank Indonesia",
         "url": "https://www.bi.go.id/en/iru/highlight-news/Pages/BI-Rate-Raised-25-bps-to-6,25-Strengthening-Stability,-Supporting-Economic-Growth.aspx"
       },
       {
-        "name": "Bisnis Indonesia",
-        "url": "https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-625-di-desember-2026"
+        "name": "Bisnis.com",
+        "url": "https://ekonomi.bisnis.com/read/20261216/9/2030066/breaking-bi-naikkan-bi-rate-jadi-625-di-desember-2026"
       },
       {
         "name": "Kontan",
         "url": "https://pusatdata.kontan.co.id/infografik/298/BI-Rate-Naik-Menjadi-6,25-pada-Desember-2026"
+      },
+      {
+        "name": "CNBC Indonesia",
+        "url": "https://www.cnbcindonesia.com/research/20261214093503-128-793845/inflasi-defisit-apbn-pengangguran-ini-14-rapor-ekonomi-ri-akhir-2026"
       }
     ]
   },
   "dailyPulse": {
     "usdIdr": {
-      "value": 18448,
-      "previousValue": 18429,
+      "value": 18471,
+      "previousValue": 18448,
       "unit": "IDR",
       "sourceLabel": "Ref. Pasar ECB (Frankfurter)",
-      "period": "28 Des 2026",
+      "period": "29 Des 2026",
       "sourceUrl": "https://www.frankfurter.dev",
       "sparkline30d": [
-        {
-          "date": "16 Nov",
-          "value": 18259
-        },
         {
           "date": "17 Nov",
           "value": 18271
@@ -170,6 +170,10 @@
         {
           "date": "28 Des",
           "value": 18448
+        },
+        {
+          "date": "29 Des",
+          "value": 18471
         }
       ]
     },
@@ -181,10 +185,6 @@
       "period": "18 Desember 2026",
       "sourceUrl": "https://investasi.kontan.co.id/news/bi-rate-naik-dan-asing-keluar-yield-sbn-berpotensi-bergerak-sideways",
       "sparkline30d": [
-        {
-          "date": "30 Nov",
-          "value": 6.79
-        },
         {
           "date": "01 Des",
           "value": 6.81
@@ -300,10 +300,14 @@
         {
           "date": "29 Des",
           "value": 8.15
+        },
+        {
+          "date": "30 Des",
+          "value": 8.15
         }
       ],
       "ust10yValue": 5.04,
-      "ust10yPreviousValue": 5.03
+      "ust10yPreviousValue": 5.04
     },
     "dxy": {
       "value": 125.37,
@@ -566,17 +570,13 @@
       ]
     },
     "ihsg": {
-      "value": 5189.2,
-      "previousValue": 5186.5,
+      "value": 5173.9,
+      "previousValue": 5189.2,
       "unit": "Poin",
       "sourceLabel": "BEI (^JKSE)",
-      "period": "23 Des 2026",
+      "period": "28 Des 2026",
       "sourceUrl": "https://finance.yahoo.com/quote/%5EJKSE",
       "sparkline30d": [
-        {
-          "date": "12 Nov",
-          "value": 5250.9
-        },
         {
           "date": "13 Nov",
           "value": 5344.4
@@ -692,6 +692,10 @@
         {
           "date": "23 Des",
           "value": 5189.2
+        },
+        {
+          "date": "28 Des",
+          "value": 5173.9
         }
       ]
     }
@@ -928,7 +932,7 @@
       "pmi": 54.8,
       "fxReservesUsdB": 147.9,
       "tradeBalanceUsdB": 1.65,
-      "usdIdrEndMonth": 18448,
+      "usdIdrEndMonth": 18471,
       "apbnDeficitPctGdp": 1.8
     }
   ],
@@ -1050,13 +1054,13 @@
     "ffr": {
       "value": 4.25,
       "previousValue": 4,
-      "period": "28 Des 2026",
+      "period": "29 Des 2026",
       "source": "Federal Reserve (FRED DFEDTARU)"
     },
     "ust10y": {
       "value": 5.04,
-      "previousValue": 5.03,
-      "period": "24 Des 2026",
+      "previousValue": 5.04,
+      "period": "28 Des 2026",
       "source": "US Treasury (FRED DGS10)"
     }
   }
