@@ -1,21 +1,5 @@
 [
   {
-    "month": "Jan 26",
-    "isoMonth": "2026-01",
-    "ffr": 3.75,
-    "biRate": 5.5,
-    "creditGrowthYoY": 10.2,
-    "inflationHeadlineYoY": 1.62,
-    "inflationCoreYoY": 2.08,
-    "inflationVolatileYoY": 1.35,
-    "ikk": 124.2,
-    "pmi": 51.4,
-    "fxReservesUsdB": 146.2,
-    "tradeBalanceUsdB": 2.75,
-    "usdIdrEndMonth": 16788,
-    "apbnDeficitPctGdp": 0.14
-  },
-  {
     "month": "Feb 26",
     "isoMonth": "2026-02",
     "ffr": 3.75,
@@ -188,7 +172,23 @@
     "pmi": 54.8,
     "fxReservesUsdB": 147.9,
     "tradeBalanceUsdB": 1.65,
-    "usdIdrEndMonth": 18501,
+    "usdIdrEndMonth": 18522,
+    "apbnDeficitPctGdp": 1.8
+  },
+  {
+    "month": "Jan 27",
+    "isoMonth": "2027-01",
+    "ffr": 4.25,
+    "biRate": 6.25,
+    "creditGrowthYoY": 13.79,
+    "inflationHeadlineYoY": 3.01,
+    "inflationCoreYoY": 2.41,
+    "inflationVolatileYoY": 5.23,
+    "ikk": 119.7,
+    "pmi": 54.8,
+    "fxReservesUsdB": 147.9,
+    "tradeBalanceUsdB": 1.65,
+    "usdIdrEndMonth": 18522,
     "apbnDeficitPctGdp": 1.8
   }
 ]
