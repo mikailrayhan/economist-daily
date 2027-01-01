@@ -1,14 +1,14 @@
 {
   "meta": {
-    "asOfTimestamp": "2027-01-01T06:31:20+07:00",
-    "asOfDate": "2027-01-01",
-    "displayDate": "1 Januari 2027",
-    "displayTime": "06:31 WIB",
+    "asOfTimestamp": "2027-01-02T06:30:26+07:00",
+    "asOfDate": "2027-01-02",
+    "displayDate": "2 Januari 2027",
+    "displayTime": "06:30 WIB",
     "mode": "live",
     "version": "1.0"
   },
   "morningBrief": {
-    "headline": "Morning Macro Brief: BI-Rate Naik ke Level 6,25% di Tengah Tekanan The Fed dan Volatilitas Kurs",
+    "headline": "Morning Macro Brief: BI-Rate di Angka 6,25% di Tengah Tekanan Ekspektasi The Fed",
     "statuses": {
       "monetaryStance": {
         "label": "Stance Moneter",
@@ -18,7 +18,7 @@
       "externalPressure": {
         "label": "Tekanan Eksternal",
         "value": "Tinggi (USD/IDR Rp18.522)",
-        "tone": "danger"
+        "tone": "warning"
       },
       "inflationZone": {
         "label": "Zona Inflasi",
@@ -26,19 +26,15 @@
         "tone": "safe"
       }
     },
-    "summary": "Bank Indonesia mengesahkan kenaikan BI-Rate sebesar 25 bps ke level 6,25% guna meredam tekanan eksternal dari pengetatan lanjutan The Federal Reserve. Di tengah inflasi IHK domestik yang tetap terjaga di zona sasaran pada level 3,01% YoY dan cadangan devisa yang kuat sebesar USD 147,9 miliar, otoritas moneter berupaya menjaga stabilitas nilai tukar Rupiah di kisaran Rp18.522 per dolar AS. Langkah pro-stabilitas ini berjalan beriringan dengan defisit APBN yang terkendali pada level 1,80% PDB untuk menopang ketahanan ekonomi nasional.",
+    "summary": "Bank Indonesia mempertahankan stance moneter yang ketat dengan menaikkan BI-Rate ke level 6,25% sebagai langkah pre-emptive menjaga stabilitas nilai tukar Rupiah di tengah penguatan dolar AS dan ekspektasi kenaikan suku bunga lanjutan oleh The Fed. Di sisi domestik, inflasi IHK yang terjaga pada level 3,01% YoY serta cadangan devisa yang kuat sebesar USD 147,9 miliar memberikan penyangga fundamental di tengah defisit APBN yang terkendali pada angka 1,80% PDB. Pergerakan pasar keuangan domestik tetap dibayangi oleh volatilitas eksternal, mendorong kehati-hatian investor dalam mengantisipasi arah kebijakan bank sentral global ke depan.",
     "sources": [
       {
+        "name": "Bank Indonesia Monetary Policy Review",
+        "url": "https://www.bi.go.id/en/publikasi/laporan/Documents/MPR-November-2026.pdf"
+      },
+      {
         "name": "CNBC Indonesia Research",
-        "url": "https://www.cnbcindonesia.com/research/20261213185015-128-793739/ri-dihujani-13-kabar-genting-pekan-ini-bi-rate-nasib-apbn--ktt-g20"
-      },
-      {
-        "name": "CNBC Indonesia Market",
-        "url": "https://www.cnbcindonesia.com/market/20261216063055-17-794563/new-normal-rupiah-bi-rate-diramal-baru-naik-ke-65-pada-2027"
-      },
-      {
-        "name": "Bank Indonesia News Release",
-        "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_288426.aspx"
+        "url": "https://www.cnbcindonesia.com/research/20261230053147-128-798245/tutup-tahun-makin-mencekam-ihsg-rupiah-b"
       },
       {
         "name": "Kontan Nasional",
@@ -181,14 +177,10 @@
       "value": 8.13,
       "previousValue": 7.25,
       "unit": "%",
-      "sourceLabel": "KONTAN & FRED DGS10",
+      "sourceLabel": "Kontan TV & FRED DGS10",
       "period": "17 Desember 2026",
       "sourceUrl": "https://tv.kontan.co.id/video/RPBOFzvo2rI",
       "sparkline30d": [
-        {
-          "date": "03 Des",
-          "value": 6.82
-        },
         {
           "date": "04 Des",
           "value": 6.84
@@ -303,6 +295,10 @@
         },
         {
           "date": "01 Jan",
+          "value": 8.13
+        },
+        {
+          "date": "02 Jan",
           "value": 8.13
         }
       ],
@@ -940,12 +936,12 @@
     "pdbYoY": {
       "value": 5.47,
       "previousValue": 5.29,
-      "period": "Triwulan III 2026",
-      "source": "BPS-Statistics Indonesia",
+      "period": "Triwulan III-2026",
+      "source": "ANTARA News",
       "periodYYYYMM": "2026-Q3",
       "verificationStatus": "AUTO-GROUNDED",
-      "sourceUrl": "https://www.bps.go.id/en/pressrelease/2026/11/05/169700/indonesia-s-economic-growth-in-q3-2026-was-5-47-percent--y-on-y-.html",
-      "verifiedAt": "2026-12-31"
+      "sourceUrl": "https://www.antaranews.com/berita/5890783/dbs-group-research-prediksi-prospek-pertumbuhan-ekonomi-ri-2027-stabil",
+      "verifiedAt": "2027-01-02"
     },
     "pmi": {
       "value": 54.8,
@@ -965,7 +961,7 @@
       "periodYYYYMM": "2026-11",
       "verificationStatus": "AUTO-GROUNDED",
       "sourceUrl": "https://www.bi.go.id/id/publikasi/laporan/Documents/SK-November-2026.pdf",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-02"
     },
     "iprYoY": {
       "value": 1.2,
@@ -985,7 +981,7 @@
       "periodYYYYMM": "2026-12",
       "verificationStatus": "AUTO-GROUNDED",
       "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-02"
     },
     "inflation": {
       "headlineYoY": 3.01,
@@ -1010,14 +1006,14 @@
       "verifiedAt": "2026-12-31"
     },
     "nplGross": {
-      "value": 2.1,
-      "previousValue": 2.09,
-      "period": "Juli 2026",
-      "source": "Kontan",
-      "periodYYYYMM": "2026-07",
+      "value": 2.06,
+      "previousValue": 2.07,
+      "period": "Oktober 2026",
+      "source": "OJK",
+      "periodYYYYMM": "2026-10",
       "verificationStatus": "AUTO-GROUNDED",
       "sourceUrl": "https://insight.kontan.co.id/news/nilai-npl-bengkak-meski-rasio-turun",
-      "verifiedAt": "2026-12-31"
+      "verifiedAt": "2027-01-02"
     },
     "fxReserves": {
       "valueUsdB": 147.9,
@@ -1054,7 +1050,7 @@
     "ffr": {
       "value": 4.25,
       "previousValue": 4,
-      "period": "31 Des 2026",
+      "period": "1 Jan 2027",
       "source": "Federal Reserve (FRED DFEDTARU)"
     },
     "ust10y": {

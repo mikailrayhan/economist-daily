@@ -1,15 +1,15 @@
 {
-  "lastReviewed": "2026-12-31",
-  "lastMonthlySync": "2026-12-31",
+  "lastReviewed": "2027-01-02",
+  "lastMonthlySync": "2027-01-02",
   "pdbYoY": {
     "value": 5.47,
     "previousValue": 5.29,
-    "period": "Triwulan III 2026",
-    "source": "BPS-Statistics Indonesia",
+    "period": "Triwulan III-2026",
+    "source": "ANTARA News",
     "periodYYYYMM": "2026-Q3",
     "verificationStatus": "AUTO-GROUNDED",
-    "sourceUrl": "https://www.bps.go.id/en/pressrelease/2026/11/05/169700/indonesia-s-economic-growth-in-q3-2026-was-5-47-percent--y-on-y-.html",
-    "verifiedAt": "2026-12-31"
+    "sourceUrl": "https://www.antaranews.com/berita/5890783/dbs-group-research-prediksi-prospek-pertumbuhan-ekonomi-ri-2027-stabil",
+    "verifiedAt": "2027-01-02"
   },
   "pmi": {
     "value": 54.8,
@@ -29,7 +29,7 @@
     "periodYYYYMM": "2026-11",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://www.bi.go.id/id/publikasi/laporan/Documents/SK-November-2026.pdf",
-    "verifiedAt": "2026-12-31"
+    "verifiedAt": "2027-01-02"
   },
   "iprYoY": {
     "value": 1.2,
@@ -49,7 +49,7 @@
     "periodYYYYMM": "2026-12",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
-    "verifiedAt": "2026-12-31"
+    "verifiedAt": "2027-01-02"
   },
   "inflation": {
     "headlineYoY": 3.01,
@@ -74,14 +74,14 @@
     "verifiedAt": "2026-12-31"
   },
   "nplGross": {
-    "value": 2.1,
-    "previousValue": 2.09,
-    "period": "Juli 2026",
-    "source": "Kontan",
-    "periodYYYYMM": "2026-07",
+    "value": 2.06,
+    "previousValue": 2.07,
+    "period": "Oktober 2026",
+    "source": "OJK",
+    "periodYYYYMM": "2026-10",
     "verificationStatus": "AUTO-GROUNDED",
     "sourceUrl": "https://insight.kontan.co.id/news/nilai-npl-bengkak-meski-rasio-turun",
-    "verifiedAt": "2026-12-31"
+    "verifiedAt": "2027-01-02"
   },
   "fxReserves": {
     "valueUsdB": 147.9,
